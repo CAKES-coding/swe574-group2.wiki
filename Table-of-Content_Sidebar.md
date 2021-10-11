@@ -2,7 +2,8 @@
 ## Home
 
 ## Team
-
+[Responsibilities](https://github.com/active-sludge/swe574-group2/wiki/Responsibilities)
+[Meet the team]()
 ## Version Management (Git)
 [Git Procedure](https://github.com/active-sludge/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)
 ## Issue Management

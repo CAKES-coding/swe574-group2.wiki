@@ -1,2 +1,2 @@
 ## Weekly meeting notes:
-* [Week 1](week1)
+* [Week 1](Week 1)

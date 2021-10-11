@@ -1,6 +1,9 @@
-##### Table of Contents  
+# Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a name="headers"/>
-## Headers
+## Home
+## Team
+## Version Management (Git)
+## Issue Management
+## 

@@ -1,4 +1,4 @@
-## Main workflow for issue tracking and general issue template is explained below.
+Main workflow for issue tracking and general issue template is explained below.
 
 
 # Issue Structure
@@ -15,10 +15,11 @@ Issue structure will have at least below:
 - Additional document or images
 
 
-# Labels:
+# Labels
 Frontend, Backend, DevOps, Effort (Fibonacci), Priority (Low, high, blocker), Requirement, Design, Documentation, Research, Testing, Bug, Feature, Support Need (a label to identify issues regarding questions to be asked to rest of the class or instructor)
 
-# Project Columns:
+
+# Project Columns
 1. Backlog (Awaiting triage)
 2. Todo
 3. In Development

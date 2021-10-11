@@ -11,3 +11,4 @@
 ## Issue Management
 [Issue Tracking Procedure and Workflow](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
 ## Weekly Reports
+[Week 1](https://github.com/active-sludge/swe574-group2/wiki/week1)

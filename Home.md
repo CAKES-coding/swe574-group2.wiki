@@ -13,10 +13,10 @@ Desc.
 Desc.
 
 # Project team:
-* Anıl Turan
-* Can Dayan (**Project Manager)**
-* Emre Çalık
-* Kenan Kural
-* Semih Solmaz (**Project Communicator**)
+* 🍰 **C** an Dayan (**Project Manager)**
+* 🍰 **A** nıl Turan
+* 🍰 **K** enan Kural
+* 🍰 **E** mre Çalık
+* 🍰 **S** emih Solmaz (**Project Communicator**)
 
 

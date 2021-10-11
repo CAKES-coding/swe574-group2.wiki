@@ -16,7 +16,7 @@ Issue structure will have at least below:
 
 
 # Labels:
-Frontend, Backend, DevOps, Effort (Fibonacci), Priority (Low, high, blocker), Requirement, Design, Documentation, Research, Testing, Bug, Feature.
+Frontend, Backend, DevOps, Effort (Fibonacci), Priority (Low, high, blocker), Requirement, Design, Documentation, Research, Testing, Bug, Feature, Support Need (a label to identify issues regarding questions to be asked to rest of the class or instructor)
 
 # Project Columns:
 1. Backlog (Awaiting triage)

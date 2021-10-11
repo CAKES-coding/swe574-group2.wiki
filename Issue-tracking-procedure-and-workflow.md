@@ -12,4 +12,11 @@ Issue structure will have at least below:
 	- Effort (Fibonacci number)
 	- Estimated time
 	- Finished time
-Additional document or images
+- Additional document or images
+
+
+Labels:
+Frontend, Backend, DevOps, 
+Effort (Fibonacci), Priority (Low, high, blocker)
+Requirement, Design, Documentation, Research, Testing
+Bug, Feature, 

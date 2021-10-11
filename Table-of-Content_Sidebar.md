@@ -1,5 +1,6 @@
 # Table of Contents  
 ## Home
+[Home](https://github.com/active-sludge/swe574-group2/wiki)
 
 ## Team
 [Responsibilities](https://github.com/active-sludge/swe574-group2/wiki/Responsibilities)

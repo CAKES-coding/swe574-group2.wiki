@@ -15,8 +15,14 @@ Issue structure will have at least below:
 - Additional document or images
 
 
-Labels:
-Frontend, Backend, DevOps, 
-Effort (Fibonacci), Priority (Low, high, blocker)
-Requirement, Design, Documentation, Research, Testing
-Bug, Feature, 
+# Labels:
+Frontend, Backend, DevOps, Effort (Fibonacci), Priority (Low, high, blocker), Requirement, Design, Documentation, Research, Testing, Bug, Feature.
+
+# Project Columns:
+1. Backlog (Awaiting triage)
+2. Todo
+3. In Development
+4. Review
+5. Testing
+6. Done
+

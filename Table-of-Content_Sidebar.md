@@ -29,5 +29,6 @@ Project Execution Plan
 
 [Team Meeting #2 (16.10.2021)](https://github.com/active-sludge/swe574-group2/wiki/Team-Meeting-%232-(16.10.2021))
 
-## Weekly Reports
-[Week 1](https://github.com/active-sludge/swe574-group2/wiki/week1)
+
+## :stopwatch: Weekly Efforts
+[Weekly efforts](https://github.com/active-sludge/swe574-group2/wiki/Weekly-efforts)

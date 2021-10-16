@@ -1,23 +1,22 @@
 # Table of Contents  
-## Home
-[Home](https://github.com/active-sludge/swe574-group2/wiki)
+## :derelict_house: [Home](https://github.com/active-sludge/swe574-group2/wiki)
 
-## Team
+## :100: Team
 [Responsibilities](https://github.com/active-sludge/swe574-group2/wiki/Responsibilities)
 
 [Project Team](https://github.com/active-sludge/swe574-group2/wiki/Project-team)
 
-## Version Management (Git)
+## :floppy_disk: Version Management (Git)
 [Git Procedure](https://github.com/active-sludge/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)
 
 Pull Request Procedure
 
-## Issue Management
+## :vhs: Issue Management
 [Issue Tracking Procedure and Workflow](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
 
 Project Columns
 
-## Project Management
+## :office: Project Management
 [Requirements](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)
 
 Project Design
@@ -25,7 +24,8 @@ Project Design
 Project Execution Plan
 
 
-
+## :chart_with_upwards_trend: Meetings
+[Team Meeting #1 (16.10.2021)](https://github.com/active-sludge/swe574-group2/wiki/Team-Meeting-%231-(16.10.2021))
 
 ## Weekly Reports
 [Week 1](https://github.com/active-sludge/swe574-group2/wiki/week1)

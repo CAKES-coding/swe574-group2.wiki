@@ -18,7 +18,7 @@ Pull Request Procedure
 Project Columns
 
 ## Project Management
-Requirements
+[Requirements](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)
 
 Project Design
 

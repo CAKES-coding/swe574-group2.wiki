@@ -1,5 +1,6 @@
 ### Agenda
 
+*  Meet with the team. Introduction.
 *  Orientation to the repository.
 *  Documentation of meeting notes
 *  Preparation of communication plan and document into our repository's Wiki page.
@@ -11,7 +12,7 @@
 * Create workflow and issue structure
 * Document workflow and issue structure (statuses, labels) on project wiki
 * Assign communicator and PM roles
-Agreed on how to write issues
+* Agreed on how to write issues
 
 
 ### Attendees

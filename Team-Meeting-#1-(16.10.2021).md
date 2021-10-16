@@ -8,17 +8,20 @@
 
 ### Meeting Notes
 
-* 
+* Create workflow and issue structure
+* Document workflow and issue structure (statuses, labels) on project wiki
+* Assign communicator and PM roles
+Agreed on how to write issues
 
 
 ### Action Plan
 
 | Action                | Deadline          |Owner |
 |:----------------------|-------------------|------|
-| #                     |                   |      |
-| #                     |                   |      |
-| #                     |                   |      |
- 
+| # Create workflow and issue structure|   |   |
+| # Document workflow and issue structure (statuses, labels) on project wiki|   |   |
+| # Assign communicator and PM roles|    |   |
+| # Agreed on how to write issues|    |    |
 
 
 ### Attendees

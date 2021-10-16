@@ -3,15 +3,23 @@ You will have a glossary in order to clarify some terms which could be strugglin
 This page will be updated regularly until the final requirements are decided and finalized. 
 
 - ### Glossary 
+Endoint: Lorem ipsum sid dolor amed
+
+### Elicitation Questinaire
+| # | Question |
+| ------ | ------ |
+| 1 | Should we establish 2FA mechanism while logining in ?| 
 
 
-- ### Functional Requirements
+### Functional Requirements
 | # | Requirement Description |
 | ------ | ------ |
 | 1 | The web application shall enable users to login|
 
 
-- ### Non-Functional Requirements
-| # | Question |
+### Non-Functional Requirements
+| # | Requirement Description |
 | ------ | ------ |
-| 1 | Should we establish 2FA mechanism while logining in ?| 
+| 1 | The web application shall enable users to login|
+
+

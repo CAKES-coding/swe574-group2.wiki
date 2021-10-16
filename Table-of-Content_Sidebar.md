@@ -9,7 +9,7 @@
 ## :floppy_disk: Version Management (Git)
 [Git Procedure](https://github.com/active-sludge/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)
 
-Pull Request Procedure
+[Pull Request Procedure](https://github.com/active-sludge/swe574-group2/wiki/Pull-Request-Procedure)
 
 ## :vhs: Issue Management
 [Issue Tracking Procedure and Workflow](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)

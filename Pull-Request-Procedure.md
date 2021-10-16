@@ -19,13 +19,14 @@ Commit message should be;
 * Easy to read,
 * Imperative statements.
 
-`Add new label to home page.`
+'Add new label to home page.'
 
-`Inject LocationManager dependency.`
+'Inject LocationManager dependency.'
 
-`Change home template theme variables. Fix static file name typo.`
+'Change home template theme variables. Fix static file name typo.'
 
-Push to remote repository.
+
+After commit, push to remote repository.
 
 ## 3. Create pull request
 

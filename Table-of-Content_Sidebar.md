@@ -16,6 +16,8 @@
 
 [Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 
+[Issue Templates](https://github.com/active-sludge/swe574-group2/wiki/Issue-Templates)
+
 ## :office: Project Management
 [Requirements](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)
 

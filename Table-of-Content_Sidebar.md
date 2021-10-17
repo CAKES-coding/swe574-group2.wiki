@@ -13,6 +13,7 @@
 
 ## :vhs: Issue Management
 [Issue Tracking Procedure](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
+[Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 
 [Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 

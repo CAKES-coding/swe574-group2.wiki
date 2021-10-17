@@ -9,23 +9,33 @@ Roles will change to maximize variety of work and learning experience for each p
 ## Project Manager
 * Ensures the project is on track in terms of time, scope and resources.
 * Makes the desicions regarding to the lifecycle of each issues.
-* Distributes workload fairly between teammates
-* Targets each team member maximum gains from the class
+* Ensures the team procedures are well understood by each team members
+* Distributes workload fairly
+* Targets each team member's maximum gains from the class
 
 
 ## Project Communicator
 * Organizes meetings and ensures clear communication with the customer
-* Acts as the representetive of the team for the customer
+* Acts as the representetive of the team to the customer
 * Makes presentations about the ongoings of the project
 
 
 ## Analyst
-Desc.
+* Extracts the requirements from the customer statements
+* Prepares questinaires to sanitize requirements
+* Elicitates requirements so that the team implements the correct requirements as straight forward as possible
+* Ensures that the customer requirements are well understood by the team
 
 
 ## Developer
-Desc.
+* Writes readable code in a future thinking manner
+* Makes the necessary design pattern and architectural decisions
+* Give reviews to, and approves the pull requests to ensure the code base is sustainable throughout the project
+* Writes unit tests
+* Makes the alfa tests of the feature before pull request
 
 
 ## Tester
-Desc.
+* Tests peer reviewed deliverables before merge
+* Opens bugs and tracks their status
+* Acts as the customer's respresentetive inside the team

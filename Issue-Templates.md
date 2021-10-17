@@ -4,7 +4,7 @@ Issue templates will be used to communicate needs as clear and straightforward a
 ***
 
 
-## Feature Issue
+## ⭐️ Feature Issue
 
 
 **Is your feature request related to a problem? Please describe.**
@@ -24,7 +24,7 @@ Add any other context or screenshots about the feature request here.
 ***
 
 
-## Bug Report Issue
+## 🐞 Bug Report Issue
 
 **Describe the bug**
 A clear and concise description of what the bug is.

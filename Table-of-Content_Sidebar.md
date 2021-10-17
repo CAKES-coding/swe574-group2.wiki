@@ -12,8 +12,9 @@
 [Pull Request Procedure](https://github.com/active-sludge/swe574-group2/wiki/Pull-Request-Procedure)
 
 ## :vhs: Issue Management
-[Issue Tracking Procedure and Workflow](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
+[Issue Tracking Procedure](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
 
+[Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 
 ## :office: Project Management
 [Requirements](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)

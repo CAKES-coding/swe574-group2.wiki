@@ -14,7 +14,6 @@
 ## :vhs: Issue Management
 [Issue Tracking Procedure and Workflow](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
 
-Project Columns
 
 ## :office: Project Management
 [Requirements](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)

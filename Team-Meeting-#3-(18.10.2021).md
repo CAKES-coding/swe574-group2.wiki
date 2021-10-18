@@ -41,7 +41,6 @@ Attendees:
 | # Requirements elicitation| 23.10.2021 13:00 | Everyone |
 | # Review all 573 projects | 23.10.2021 13:00 | Everyone |
 | # Build Semih's project in the repository | 21.10.2021 22:00 | Semih-Can |
-| # Review all 573 projects | 23.10.2021 13:00 | Everyone |
 | # Extend ReadMe | 23.10.2021 13:00 | Kenan |
 | # Open issues for this week | 23.10.2021 13:00 | Emre |
 | # Integrate CI/CD with GitHub action | 23.10.2021 13:00 | Anıl |

@@ -20,7 +20,7 @@
 
 | Action                | Deadline          |Owner |
 |:----------------------|-------------------|------|
-| # Fill the effort tracking table each week regularly|   |   |
+| # Fill the effort tracking table each week regularly| 17.10.2021 20:00 | Everyone |
 
 
 

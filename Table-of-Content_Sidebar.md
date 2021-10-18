@@ -36,5 +36,6 @@ Project Execution Plan
 
 
 ## :stopwatch: Weekly Efforts
-[Weekly efforts](https://github.com/active-sludge/swe574-group2/wiki/Weekly-efforts)
+[Weekly Team Efforts](https://github.com/active-sludge/swe574-group2/wiki/Weekly-efforts)
+
 [Personal Efforts]()

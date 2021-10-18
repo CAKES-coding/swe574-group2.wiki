@@ -3,7 +3,7 @@
 Team members shall enter their efforts until 20:00 on every Sunday.
 
 
-| Task                         | Type of work      | Duration (Hour) | Assignee    | Week |
+| **Task**                         | **Type of work**      | **Duration (Hour)** | **Assignee**    | **Week** |
 |:-----------------------------|------------------:|----------------:|-------------|------|
 | #1 Summarize the weekly effort | Documentation | 1 | Can | 1 | 
 | #2 Meet with the group | Meeting | 1 | Everyone | 1 | 

@@ -38,4 +38,4 @@ Project Execution Plan
 ## :stopwatch: Weekly Efforts
 [Team Efforts](https://github.com/active-sludge/swe574-group2/wiki/Team-Efforts)
 
-[Personal Efforts]()
+[Personal Efforts](https://github.com/active-sludge/swe574-group2/wiki/Personal-Efforts)

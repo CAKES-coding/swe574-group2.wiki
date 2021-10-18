@@ -20,8 +20,7 @@ Welcome to the swe574-group2 wiki!
 ***
 
 
-
-👨‍💻👨‍💻👨‍💻👨‍💻👨‍💻 
+🧑🏻‍💻🧑🏼‍💻🧑🏽‍💻🧑🏾‍💻🧑🏿‍💻
 
 We are a team that is committed to delivering the best project this class has ever seen in its history.
 Below are the handsome gentlemen that will make this possible:

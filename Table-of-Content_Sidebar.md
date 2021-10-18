@@ -34,6 +34,10 @@ Project Execution Plan
 
 [Team Meeting #2 (16.10.2021)](https://github.com/active-sludge/swe574-group2/wiki/Team-Meeting-%232-(16.10.2021))
 
+[Team Meeting #3 (18.10.2021)](https://github.com/CAKES-coding/swe574-group2/wiki/Team-Meeting-%233-(18.10.2021))
+
+
+
 
 ## :stopwatch: Weekly Efforts
 [Team Efforts](https://github.com/active-sludge/swe574-group2/wiki/Team-Efforts)

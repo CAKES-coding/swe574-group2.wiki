@@ -6,18 +6,20 @@
 
 [Project Team](https://github.com/active-sludge/swe574-group2/wiki/Project-team)
 
+
 ## :floppy_disk: Version Management (Git)
 [Git Procedure](https://github.com/active-sludge/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)
 
 [Pull Request Procedure](https://github.com/active-sludge/swe574-group2/wiki/Pull-Request-Procedure)
 
+
 ## :vhs: Issue Management
 [Issue Tracking Procedure](https://github.com/active-sludge/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
-[Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 
 [Issue Life Cycle](https://github.com/active-sludge/swe574-group2/wiki/Issue-Life-Cycle)
 
 [Issue Templates](https://github.com/active-sludge/swe574-group2/wiki/Issue-Templates)
+
 
 ## :office: Project Management
 [Requirement Elicitation](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)
@@ -35,3 +37,4 @@ Project Execution Plan
 
 ## :stopwatch: Weekly Efforts
 [Weekly efforts](https://github.com/active-sludge/swe574-group2/wiki/Weekly-efforts)
+[Personal Efforts]()

@@ -8,7 +8,13 @@ Endoint: Lorem ipsum sid dolor amed
 ### Elicitation Questinaire
 | # | Question |
 | ------ | ------ |
-| 1 | Should we establish 2FA mechanism while logining in ?| 
+| 1 | Is there a constraint about tagging an article? |
+| 2 | Are followers and following users going to be visible? |
+| 3 | Is there going to be a limit of tags? |
+| 4 | Is there going to be a limit to followers? |
+| 5 | Can users make their profiles private? |
+| 6 | Can a user stop someone from following them? |
+| 7 | When a user wants to follow another user, should the folliwing user ask to follow? |
 
 
 ### Functional Requirements

@@ -14,7 +14,22 @@ Endoint: Lorem ipsum sid dolor amed
 ### Functional Requirements
 | # | Requirement Description |
 | ------ | ------ |
-| 1 | The web application shall enable users to login|
+| 1 | User shall tag not just the whole article also a piece of an article. |
+| 2 | User shall search for an article between a time interval. |
+| 3 | User shall order the search results. |
+| 4 | User shall filter the search results. |
+| 5 | User shall see the profile of other users. |
+| 6 | User shall see the articles that other users are tagged. |
+| 7 | User shall see other users tags. |
+| 8 | User shall follow other users. |
+| 9 | User shall search using the tags. |
+| 10 | User shall give feedback to articles with a thumbs up or down button. |
+| 11 | User shall see which article other users see. |
+| 12 | User shall see which article other users tagged |
+| 13 | User shall see which article other users give feedback. |
+| 14 | System shall show suggestions based on search history and relevancy. |
+| 15 | System shall show suggestions based on the previous given tags. |
+| 16 | System shall prioritize showing tagged articles. |
 
 
 ### Non-Functional Requirements

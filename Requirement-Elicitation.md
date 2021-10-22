@@ -1,9 +1,16 @@
-In this page, you will be able to review all the requirements needed in order to complete and deliver a solid & successful project. 
+On this page, you will be able to review all the requirements needed in order to complete and deliver a solid & successful project. 
 You will have a glossary in order to clarify some terms which could be struggling to understand clearly.
 This page will be updated regularly until the final requirements are decided and finalized. 
 
-- ### Glossary 
-Endoint: Lorem ipsum sid dolor amed
+
+### Glossary 
+* User: A user who has an account and uses the app.
+* Term: A set of strings to be searched inside the database.
+* Tag: A keyword or term assigned to a scientific document to categorize together or distinguish between each other.
+* Thumbs up: A possitive feedback given to an article
+* Thumbs down: A negative feedback given to an article
+* Following: Being able to see other users profile. 
+
 
 ### Elicitation Questinaire
 | # | Question |
@@ -41,6 +48,6 @@ Endoint: Lorem ipsum sid dolor amed
 ### Non-Functional Requirements
 | # | Requirement Description |
 | ------ | ------ |
-| 1 | The web application shall enable users to login|
+| - | - |
 
 

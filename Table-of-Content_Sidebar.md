@@ -25,7 +25,7 @@
 
 [Requirement Elicitation](https://github.com/active-sludge/swe574-group2/wiki/Requirement-Elicitation)
 
-[Scenarios]()
+[Scenarios](https://github.com/CAKES-coding/swe574-group2/wiki/Scenarios)
 
 ## :office: Project Management
 

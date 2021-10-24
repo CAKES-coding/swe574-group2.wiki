@@ -53,3 +53,28 @@
 
 
 ***
+
+
+### Scenario 3: Tag and return main page, see suggestions based on tag
+
+**User:** Kaan
+
+**Persona:** An oncologist specialized on pancreas cancer
+
+**Preconditions:**
+1. Kaan is logged in.
+2. Article detail page is displayed.
+
+**Steps:**
+1. Kaan types “pancreas cancer” on textbox specified for Wikidata items.
+2. Kaan checks wikidata items presented on the screen as a list.
+3. Kaan selects wikidata items that he wants to use to tag the article.
+4. Kaan clicks “Tag” button.
+5. Kaan returns to main page.
+6. Kaan sees suggestions for articles related to “pancreas cancer”.
+
+**Acceptance Criteria**
+1. Wikidata items are fetched and presented on the screen.
+2. Tagging process is completed and created tag is added to the article.
+3. Suggestions for articles related to “pancreas cancer” are displayed on the home page.
+

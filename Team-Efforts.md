@@ -20,3 +20,8 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 | #8 Project Responsibilities | Documentation | 0.5 | Can | 1 | 
 | #11 Add bug report and feature issue templates | Infrastructure | 0.5 | Can | 1 | 
 | #13 Add code of conduct | Documentation | 0.5 | Can | 1 | 
+| #14 Setup project | Infrastructure | 2 | Can, Semih | 2 | 
+| #16 Extend Readme | Documentation | 1 | Kenan | 2 | 
+| #17 Elicitate Requirements | Requirements | 2 | Everyone | 2 | 
+| #18 Prepare Scenarios | Documentation | 2.5 | Everyone | 2 | 
+| #20 Improve .gitignore | Infrastructure | 0.5 | Can | 2 | 

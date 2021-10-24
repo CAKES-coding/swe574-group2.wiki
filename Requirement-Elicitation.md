@@ -7,21 +7,18 @@ This page will be updated regularly until the final requirements are decided and
 * User: A user who has an account and uses the app.
 * Term: A set of strings to be searched inside the database.
 * Tag: A keyword or term assigned to a scientific document to categorize together or distinguish between each other.
-* Thumbs up: A possitive feedback given to an article
-* Thumbs down: A negative feedback given to an article
-* Following: Being able to see other users profile. 
+* Upvote: A positive feedback given to an article
+* Downvote: A negative feedback given to an article
+* Following: Being able to see other users' profile. 
 
 
 ### Elicitation Questinaire
-| # | Question |
-| ------ | ------ |
-| 1 | Is there a constraint about tagging an article? |
-| 2 | Are followers and following users going to be visible? |
-| 3 | Is there going to be a limit of tags? |
-| 4 | Is there going to be a limit to followers? |
-| 5 | Can users make their profiles private? |
-| 6 | Can a user stop someone from following them? |
-| 7 | When a user wants to follow another user, should the folliwing user ask to follow? |
+1. Is there a constraint about tagging an article?
+2. Are followers and following users going to be visible?
+3. Is there going to be a limit of tags?
+4. Is there going to be a limit to followers?
+5. Can users make their profiles private?
+6. What are the suggestions based on?
 
 
 ### Functional Requirements
@@ -113,7 +110,7 @@ This page will be updated regularly until the final requirements are decided and
 11. User shall see which article other users have downvoted.
 	
 	
-Non-functional requirements:
+### Non-functional requirements:
 1. User shall be blocked after 10 invalid password attempts. 
 2. Users' passwords shall be stored in a database with an MD5 hash. 
 3. Users shall not be able to set a password less than 8 characters. 

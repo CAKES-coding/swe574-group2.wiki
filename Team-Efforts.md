@@ -4,7 +4,7 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 
 | Number of tasks | Total Duration (Hour) | Total Weeks |
 |:---------------:|:---------------------:|:-----------:|
-| 10 | 7.5 | 1 | 
+| 15 | 15.5 | 2 | 
 
 
 

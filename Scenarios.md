@@ -78,3 +78,29 @@
 2. Tagging process is completed and created tag is added to the article.
 3. Suggestions for articles related to “pancreas cancer” are displayed on the home page.
 
+
+***
+
+
+### Scenario 4: Cenk search for article and filter in detail
+
+**User: Cenk**
+
+**Persona:** A endocrinologist specializing in diabetes, and he passionately follows Prof. Dr. Richard Patterson's articles. 
+ 
+**Preconditions:**
+1.	Cenk is logged in.
+
+**Steps:**
+1.	Cenk types “diabetics” on the search bar to search for articles.
+2.	Cenk checks search results presented on the screen as a list.
+3.	Cenk filters articles which is written by Prof. Dr. Richard Patterson
+4.	Cenk filter the articles of Richard just for last 10 days in order to see the newest ones.
+5.	Cenk check the articles and read the newly added ones.
+
+**Acceptance Criteria**
+1.	Search results regarding diabetics are fetched and presented on the screen.
+2.	Articles of Prof. Dr. Richard Patterson are filtered and presented on the screen.
+3.	Articles written in the last 10 days are successfully filtered. 
+
+

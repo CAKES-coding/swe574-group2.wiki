@@ -28,4 +28,13 @@ Utility tools and required tools and libraries for project development are liste
 3. Install dependencies:
     * At the project root folder - `pip install -r requirements.txt`
 4. Create a '.env' file:
-    * At the same folder with setting.py - `pip install -r requirements.txt`
+    * At the same folder with setting.py create a file named `.env` fill in your application, API and DB information with below keys:
+```
+SECRET_KEY={{django_secret}}
+DATABASE_NAME={{database_name}}
+DATABASE_USER={{database_username}}
+DATABASE_PASS={{database_password}}
+DATABASE_HOST={{database_host}}
+DATABASE_PORT={{database_port}}
+```
+5. Try if your server running using manage.py - `python manage.py runserver`

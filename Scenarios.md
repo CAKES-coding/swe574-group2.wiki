@@ -104,3 +104,32 @@
 3.	Articles written in the last 10 days are successfully filtered. 
 
 
+***
+
+
+### Scenario 5: Aydın upvotes/downvotes a tag
+
+**User: Aydın**
+
+**Persona:** A researcher in Cerrahpaşa University specialized in muscles and fibers
+ 
+**Preconditions:**
+1. Aydın is logged in.
+2. Some articles are already tagged with.
+3. Tags have up and down arrows at the sides, in the article detail screen.
+
+**Steps:**
+1. Aydın types “muscle fatigue” on the search bar to search for articles.
+2. Aydın checks search results regarding the tags.
+3. Aydın founds a "muscle fatigue" tag in an article.
+4. Aydın enters the detail page, and see the article is explaining a lot of type of fatigues.
+5. Aydın upvotes the tag.
+6. Aydın returns to results screen.
+7. Aydın realizes that there is an article with a "muscle fiber".
+8. Aydın enters the detail page, and see the article is actually explaining how muscles work while sewing and knitting.
+9. Aydın downvotes the tag.
+
+**Acceptance Criteria**
+1. After upvote/downvote, overall count of votes shall be presented.
+2. Same user can not vote for same tag on same article more than once.
+3. Votes affect the results order. 

@@ -1,11 +1,11 @@
 ### Scenario 1: Find and follow another user.
 
-**User:** Normal User<br>
+**User:** Ozlem<br>
 
 **Persona:** Ozlem Bakır is a Doctor of infectious diseases who is interested in covid19, she knows that Kamil Gumus, who is also interested in similar areas, is also using the system actively.<br>
 
 **Preconditions:**
-1. User is logged in.
+1. Ozlem is logged in.
 2. Home page is displayed.
 
 **Steps:**
@@ -27,12 +27,12 @@
 
 ### Scenario 2: Tag a piece of an article.
 
-**User:** Normal User<br>
+**User:** Nick<br>
 
 **Persona:** Nick Berrick is a sport scientist. He is working as a fitness instructor in a Sports Academy. He is a regular user of Wikode. While he was checking out a new article about ligaments, he found an interesting paragraph about knee fracture. Now he wants to tag that particular paragraph.<br>
 
 **Preconditions:**
-1. User is logged in.
+1. Nick is logged in.
 2. Home page is displayed.
 3. The term "ligament" is searched. 
 4. Entered into the article.

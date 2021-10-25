@@ -6,6 +6,8 @@
 
 [Project Team](https://github.com/active-sludge/swe574-group2/wiki/Project-team)
 
+[Setting up your workspace](workspace-setup)
+
 
 ## :floppy_disk: Version Management (Git)
 [Git Procedure](https://github.com/active-sludge/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)

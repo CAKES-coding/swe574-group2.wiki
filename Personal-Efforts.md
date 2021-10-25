@@ -4,12 +4,14 @@
 
 | Number of tasks | Total Duration (Hour) | Total Weeks |
 |:---------------:|:---------------------:|:-----------:|
-| 1 | 1 | 1 | 
+| 3 | 2.5 | 2 | 
 
 
 | **Task** | **Type of work**  | **Duration (Hour)** | **Assignee** | **Week** |
 |:---------|------------------:|--------------------:|--------------|---------:|
 | #4 Create a README.md file  | Documentation | 1 | Anıl | 1 | 
+| #15 Integrate CI/CD with GitHub action  | Infrastructure | 1 | Anıl | 1 | 
+| #18 Prepare Scenarios  | Documentation | 0.5 | Anıl | 2 | 
 
 
 ## 🍰 Can

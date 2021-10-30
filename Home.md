@@ -31,3 +31,19 @@ Below are the handsome gentlemen that will make this possible:
 * 🍰 **E** mre Çalık
 * 🍰 **S** emih Solmaz (**Project Communicator**)
 
+***
+
+# 📄 Index
+* [Responsibilities](https://github.com/CAKES-coding/swe574-group2/wiki/Responsibilities)
+* [Project Team](https://github.com/CAKES-coding/swe574-group2/wiki/Project-team)
+* [Setting Up Your Workspace](https://github.com/CAKES-coding/swe574-group2/wiki/workspace-setup)
+* [Git Procedure](https://github.com/CAKES-coding/swe574-group2/wiki/Git-procedure-and-basic-cheat-sheet)
+* [Pull Request Procedure](https://github.com/CAKES-coding/swe574-group2/wiki/Pull-Request-Procedure)
+* [Issue Tracking Procedure](https://github.com/CAKES-coding/swe574-group2/wiki/Issue-tracking-procedure-and-workflow)
+* [Issue Life Cycle](https://github.com/CAKES-coding/swe574-group2/wiki/Issue-Life-Cycle)
+* [Issue Templates](https://github.com/CAKES-coding/swe574-group2/wiki/Issue-Templates)
+* [Requirement Elicitation](https://github.com/CAKES-coding/swe574-group2/wiki/Requirement-Elicitation)
+* [Scenarios](https://github.com/CAKES-coding/swe574-group2/wiki/Scenarios)
+* [Mockups](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups)
+* [Sequence Diagram](https://github.com/CAKES-coding/swe574-group2/wiki/Sequence-Diagram)
+* [Class Diagram](https://github.com/CAKES-coding/swe574-group2/wiki/Class-Diagram)

@@ -28,8 +28,8 @@ Attendees:
 
 | Action                | Deadline          |Owner |
 |:----------------------|-------------------|------|
-| # Changes will be made to mock*ups| 31.10.2121|| 
-| # Rec screen videos for scenarios on mock-ups 
+| # Changes will be made to mock-ups.| 31.10.2021|| 
+| # Record screen videos for scenarios on mock-ups.
 | # Add links to wiki landing page for project artifacts.| | Emre|
 
 

@@ -19,8 +19,9 @@ Attendees:
 ### Meeting Notes
 
 * Change tag upvote/downvote process.
-* Find a way to show chosen text part?
+* Find a way to show chosen text part by hovering on tag list on screen(research)
 * Rec screen videos for scenarios on mock-ups
+* Add links to wiki landing page for project artifacts.
 
 
 ### Action Plan
@@ -29,10 +30,7 @@ Attendees:
 |:----------------------|-------------------|------|
 | # Changes will be made to mock*ups| 31.10.2121|| 
 | # Rec screen videos for scenarios on mock-ups 
-| # Mockup - SD - Article Details| | Kenan|
-| # Mockup - SD - TagsList | | Semih |
-| # Mockup - SD - User Details| | Emre|
-| # Mockup - SD - Landing Page| | Semih|
+| # Add links to wiki landing page for project artifacts.| | Emre|
 
 
 ### Meeting info

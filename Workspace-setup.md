@@ -26,7 +26,7 @@ Utility tools and required tools and libraries for project development are liste
         * Select Project/Wikode as project folder
         * Setup Python interpreter
 3. Install dependencies:
-    * At the project root folder - `pip install -r requirements.txt`
+    * At the project root folder - `pip install -r requirements.txt` (for Mac psycopg2 library wont build use psycopg2-binary)
 4. Create a '.env' file:
     * At the same folder with setting.py create a file named `.env` fill in your application, API and DB information with below keys:
 ```

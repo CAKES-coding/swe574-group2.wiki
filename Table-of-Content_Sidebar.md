@@ -29,6 +29,16 @@
 
 [Scenarios](https://github.com/CAKES-coding/swe574-group2/wiki/Scenarios)
 
+
+## 📜 Design
+
+[Mockups](Mockups)
+
+[Sequence Diagram](Sequence-Diagram)
+
+[Class Diagram](Class-Diagram)
+
+
 ## :office: Project Management
 
 Project Design

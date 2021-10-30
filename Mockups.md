@@ -1,30 +1,30 @@
-## Scenarioa 1: ....
+## Scenario 1: ....
 
 Brief description
 
 [Görseller]
 
-## Scenarioa 2: ....
+## Scenario 2: ....
 
 Brief description
 
 [Görseller]
 
-## Scenarioa 3: ....
-
-Brief description
-
-[Görseller]
-
-
-## Scenarioa 4: ....
+## Scenario 3: ....
 
 Brief description
 
 [Görseller]
 
 
-## Scenarioa 5: ....
+## Scenario 4: ....
+
+Brief description
+
+[Görseller]
+
+
+## Scenario 5: ....
 
 Brief description
 

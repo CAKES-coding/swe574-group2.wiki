@@ -19,10 +19,7 @@ Brief description
 
 ## Scenario 4: ....
 
-Brief description
-
 [Görseller]
-
 
 ## Scenario 5: Aydın upvotes and downvotes a tag
 
@@ -33,3 +30,20 @@ Brief description
 * See total votes on the tag list
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/TagListTotalVotes.png" width="800"> 
+
+
+## Userdetails Page
+
+* Userdetails Page Gif
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails.gif" width="800"> 
+
+* Userdetails Page Screenshots
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-recentActivities.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followings.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 

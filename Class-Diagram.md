@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/ClassDiagram.png)

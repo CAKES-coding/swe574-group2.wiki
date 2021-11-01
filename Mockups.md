@@ -1,8 +1,18 @@
-## Scenario 1: ....
+Checkout the gifs and screenshots of early mockups.
 
-Brief description
+## Scenario 1: Emre checks out his profile
 
-[Görseller]
+Emre is a Wikode user for a decent amount of time. He finds out that he has followers! He wonders which one of his recent activities atract him followers. He says to himself maybe he should follow them back to not to be rude.
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails.gif" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-recentActivities.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followings.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 
 
 ## Scenario 2: ....
 
@@ -29,7 +39,7 @@ Cenk would like to see and read Professor Richard Patterson's articles that publ
 
 ## Scenario 5: Aydın upvotes and downvotes a tag
 
-* Give upvote or downvote to a tag
+* He cannot makeup his mind about giving upvote or downvote to the SARS-CoV-2 tag. He wants to checkout the last article tagged with this tag. 
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/UpvoteDownvoteTag.gif" width="800"> 
 
@@ -37,19 +47,3 @@ Cenk would like to see and read Professor Richard Patterson's articles that publ
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/TagListTotalVotes.png" width="800"> 
 
-
-## Userdetails Page
-
-* Userdetails Page Gif
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails.gif" width="800"> 
-
-* Userdetails Page Screenshots
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-recentActivities.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followings.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 

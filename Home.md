@@ -1,5 +1,6 @@
-Welcome to the swe574-group2 wiki!
+Welcome to the Wikode wiki!
 
+![](https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/large_wikode.png)
 
 ***
 

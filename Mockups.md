@@ -23,7 +23,7 @@ Cenk would like to see and read Professor Richard Patterson's articles that publ
 
 * Gif image for the whole process
 
-<img src="https://user-images.githubusercontent.com/10394167/139666255-1fef53c2-eb45-4ed4-bcc3-243b6b23317c.gif" width="800"> 
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/SearchFilter.gif" width="800"> 
 
 
 

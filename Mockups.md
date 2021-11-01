@@ -21,7 +21,10 @@ Brief description
 
 Cenk would like to see and read Professor Richard Patterson's articles that published in the last 10 days
 
-[Görseller]
+* Gif image for the whole process
+
+<img src="https://user-images.githubusercontent.com/10394167/139666255-1fef53c2-eb45-4ed4-bcc3-243b6b23317c.gif" width="800"> 
+
 
 
 ## Scenario 5: Aydın upvotes and downvotes a tag

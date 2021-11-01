@@ -17,9 +17,9 @@ Brief description
 [Görseller]
 
 
-## Scenario 4: ....
+## Scenario 4: Cenk searches for specific articles and filter in detail
 
-Brief description
+Cenk would like to see and read Professor Richard Patterson's articles that published in the last 10 days
 
 [Görseller]
 

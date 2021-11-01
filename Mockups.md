@@ -14,11 +14,10 @@ Emre is a Wikode user for a decent amount of time. He finds out that he has foll
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 
 
-## Scenario 2: ....
+## Scenario 2: Tag a piece of an article
 
-Brief description
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/TagAPiece.gif" width="800"> 
 
-[Görseller]
 
 ## Scenario 3: Suggestions based on tags
 

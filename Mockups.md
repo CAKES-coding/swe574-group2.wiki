@@ -20,11 +20,10 @@ Brief description
 
 [Görseller]
 
-## Scenario 3: ....
+## Scenario 3: Suggestions based on tags
 
-Brief description
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/SeeSuggestions.png" width="800"> 
 
-[Görseller]
 
 
 ## Scenario 4: Cenk searches for specific articles and filter in detail

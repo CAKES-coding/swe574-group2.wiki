@@ -52,7 +52,7 @@
 4. Nick clicks the first article of "COVID-19 in Latin America: The implications of the first confirmed case in Brazil.".
 5. Nick sees the article details.
 6. Nick highlights the text of "the third highly pathogenic coronavirus".
-7. Nick write "pathogenic-covid19" on "add Tags" text box and clicks "Save tags" button.
+7. Nick writes "covid19 pathology" on "add Tags" text box and clicks "Save tags" button.
 8. Nick sees tag is saved and the text is highlighted.
 	
 **Acceptance Criteria**
@@ -90,7 +90,7 @@
 
 ### Scenario 4: Cenk search for article and filter in detail
 
-**User: Cenk**
+**User: Cenk
 
 **Persona:** A endocrinologist specializing in diabetes, and he passionately follows Prof. Dr. Richard Patterson's articles. 
  
@@ -115,25 +115,22 @@
 
 ### Scenario 5: Aydın upvotes/downvotes a tag
 
-**User: Aydın**
+**User:** Aydın
 
-**Persona:** A researcher in Cerrahpaşa University specialized in muscles and fibers
+**Persona:** A researcher in Cerrahpaşa University specialized in lung and chest diseases. Recently, he has been investigating potential treatments to minimize the detrimental effects of covid19 virus.
  
 **Preconditions:**
 1. Aydın is logged in.
-2. Some articles are already tagged with.
-3. Tags have up and down arrows at the sides, in the article detail screen.
+2. Aydın types "covid19" on the search bar and clicks "search" button.
+3. Aydın selects "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis" article from the list.
+4. Article details page is shown.
+5. The article has already been tagged with some wikidata items such as "SARS-CoV-2" and "infectious diseases".
 
 **Steps:**
-1. Aydın types “muscle fatigue” on the search bar to search for articles.
-2. Aydın checks search results regarding the tags.
-3. Aydın founds a "muscle fatigue" tag in an article.
-4. Aydın enters the detail page, and see the article is explaining a lot of type of fatigues.
-5. Aydın upvotes the tag.
-6. Aydın returns to results screen.
-7. Aydın realizes that there is an article with a "muscle fiber".
-8. Aydın enters the detail page, and see the article is actually explaining how muscles work while sewing and knitting.
-9. Aydın downvotes the tag.
+1. Aydın reads article details.
+2. Aydın checks tags such as "SARS-CoV-2" and "infection disases".
+3. Aydın upvotes "SARS-Cov-2" tag.
+4. Aydın downvotes "SARS-Cov-2" tag.
 
 **Acceptance Criteria**
 1. After upvote/downvote, overall count of votes shall be presented.

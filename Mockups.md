@@ -18,7 +18,7 @@ Ozlem Bakır clicks "Emre Çalık" and goes to his profile page. She checks Emre
 
 ## Scenario 2: Tag a piece of an article
 
-Nick Berrick tags "the third highly pathogenic coronavirus" fragment on "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis" article with "pathogenic-covid19" keyword.
+Nick Berrick tags "the third highly pathogenic coronavirus" fragment on "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis" article with "covid19 pathology" keyword.
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/tag-highlight.png" width="800"> 
 

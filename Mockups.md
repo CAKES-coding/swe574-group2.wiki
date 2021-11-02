@@ -27,8 +27,9 @@ Nick Berrick tags "the third highly pathogenic coronavirus" fragment on "Mechani
 
 ## Scenario 3: Suggestions based on tags
 
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/SeeSuggestions.png" width="800"> 
+Kaan is investigating covid19 effects in South America. Kamil Kazan and Kazım Yayan are other researchers who use "covid19" and "South America" keywords to tag some articles.
 
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/SeeSuggestions.png" width="800"> 
 
 
 ## Scenario 4: Cenk searches for specific articles and filter in detail

@@ -1,29 +1,39 @@
-### Scenario 1: Find and follow another user.
+### Scenario 1: See profile page of another user and follow.
 
 **User:** Ozlem<br>
 
-**Persona:** Ozlem Bakır is a Doctor of infectious diseases who is interested in covid19, she knows that Kamil Gumus, who is also interested in similar areas, is also using the system actively.<br>
+**Persona:** Ozlem Bakır is a Doctor of infectious diseases who is interested in covid19. Emre Çalık and Justin Martin are well-known researchers and published articles about covid19. Ozlem read those articles and finds them quite beneficial.<br>
 
 **Preconditions:**
 1. Ozlem is logged in.
 2. Home page is displayed.
+3. Ozlem follows Justin Martin.
 
 **Steps:**
-1. Ozlem clicks on users link on header.
-2. Ozlem finds Kamil's profile and clicks on the list.
-3. Ozlem views Kamil's recent activity and main interests on Kamil's profile page.
-4. Ozlem clicks on follow button.
-5. Ozlem logs in the next day (in the mean time Kamil tags some articles and upvote some tags).
+1. Ozlem sees "Justin Martin started following Emre Çalık." on news feed.
+2. Ozlem clicks "Emre Çalık".
+3. Ozlem sees Emre Çalık' profile page.
+4. Ozlem sees articles tagged by Emre Çalık such as "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis".
+5. Ozlem clicks "recent activities".
+6. Ozlem sees Emre Çalık's recent activities such as "Emre voted for Pregnancy and Birth Outcomes during the Early Months of the COVID-19 Pandemic: The MOACC-19 Cohort"
+7. Ozlem clicks "followings".
+8. Ozlem sees Emre Çalık's followings such as "Can Dayan" and "Semih Solmaz".
+9. Ozlem closes followings modal by clicking "X" button.
+10. Ozlem clicks "followers".
+11. Ozlem sees Emre Çalık's followers such as "Kenan Kural", "Anıl Turan" and "Can Dayan".
+12. Ozlem closes followers modal by clicking "X" button.
+13. Ozlem clicks "follow" button.
+14. Ozlem sees that text on button becomes "unfollow".
 
 **Acceptance Criteria**
-1. User list is displayed.
-2. User search brings Kamil.
-3. User profile page displays recent activity and user information.
-4. Suggestions based on Kamil's activity is displayed on Ozlem's home page.
- 
+1. Ozlem sees profile page of Emre Çalık.
+2. Ozlem sees articles tagged by Emre Çalık.
+3. Ozlem sees Emre Çalık's recent activities.
+4. Ozlem sees Emre Çalık's followings.
+5. Ozlem sees Emre Çalık's followers.
+6. Ozlem sees "unfollow" button after clicking "follow" button. 
 
 ***
-
 
 ### Scenario 2: Tag a piece of an article.
 

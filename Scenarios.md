@@ -64,28 +64,25 @@
 ***
 
 
-### Scenario 3: Tag and return main page, see suggestions based on tag
+### Scenario 3: Suggestions based on tags and tagged articles
 
 **User:** Kaan
 
-**Persona:** An oncologist specialized on pancreas cancer
+**Persona:** Kaan is a researcher specialized on coronaviruses. Recently, he has been investigating covid19 effects in South America. Kamil Kazan and Kazım Yayan are other researchers who use "covid19" and "South America" keywords to tag some articles.
 
 **Preconditions:**
 1. Kaan is logged in.
-2. Article detail page is displayed.
+2. Kaan tagged some articles with "covid19" and "South America" keywords.
 
 **Steps:**
-1. Kaan types “pancreas cancer” on textbox specified for Wikidata items.
-2. Kaan checks wikidata items presented on the screen as a list.
-3. Kaan selects wikidata items that he wants to use to tag the article.
-4. Kaan clicks “Tag” button.
-5. Kaan returns to main page.
-6. Kaan sees suggestions for articles related to “pancreas cancer”.
+1. Kaan returns to home page.
+2. Kaan checks "suggestions" content of the page.
+3. Kaan sees suggested articles such as "Current situation of COVID-19 in South America", "Genetic variants and source of introduction of SARS-CoV-2 in South America." and "South America prepares for the impact of COVID-19."
+4. Kaan sees suggested users such as Kamil Kazan and Kazım Yayan.
 
 **Acceptance Criteria**
-1. Wikidata items are fetched and presented on the screen.
-2. Tagging process is completed and created tag is added to the article.
-3. Suggestions for articles related to “pancreas cancer” are displayed on the home page.
+1. Suggested articles are shown depending on user's tagged articles and tag keywords.
+2. Suggested users are shown depending on user's tagged articles and tag keywords.
 
 
 ***

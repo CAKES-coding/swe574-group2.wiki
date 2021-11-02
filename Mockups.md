@@ -1,10 +1,8 @@
 Checkout the gifs and screenshots of early mockups.
 
-## Scenario 1: Emre checks out his profile
+## Scenario 1: See profile page of another user and follow.
 
-Emre is a Wikode user for a decent amount of time. He finds out that he has followers! He wonders which one of his recent activities atract him followers. He says to himself maybe he should follow them back to not to be rude.
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails.gif" width="800"> 
+Ozlem Bakır is a Doctor of infectious diseases who is interested in covid19. Emre Çalık and Justin Martin are well-known researchers and published articles about covid19. Ozlem read those articles and finds them quite beneficial.
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
 

@@ -15,7 +15,7 @@
 3. Ozlem sees Emre Çalık' profile page.
 4. Ozlem sees articles tagged by Emre Çalık such as "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis".
 5. Ozlem clicks "recent activities".
-6. Ozlem sees Emre Çalık's recent activities such as "Emre voted for Pregnancy and Birth Outcomes during the Early Months of the COVID-19 Pandemic: The MOACC-19 Cohort"
+6. Ozlem sees Emre Çalık's recent activities such as "Emre voted for Pregnancy and Birth Outcomes during the Early Months of the COVID-19 Pandemic: The MOACC-19 Cohort".
 7. Ozlem clicks "followings".
 8. Ozlem sees Emre Çalık's followings such as "Can Dayan" and "Semih Solmaz".
 9. Ozlem closes followings modal by clicking "X" button.
@@ -90,9 +90,9 @@
 
 ### Scenario 4: Cenk search for article and filter in detail
 
-**User: Cenk
+**User:** Cenk
 
-**Persona:** A endocrinologist specializing in diabetes, and he passionately follows Prof. Dr. Richard Patterson's articles. 
+**Persona:** An endocrinologist specializing in diabetes, and he passionately follows Prof. Dr. Richard Patterson's articles. 
  
 **Preconditions:**
 1.	Cenk is logged in.

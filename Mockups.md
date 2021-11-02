@@ -2,7 +2,9 @@ Checkout the gifs and screenshots of early mockups.
 
 ## Scenario 1: See profile page of another user and follow.
 
-Ozlem Bakır checks Emre Çalık's profile and follows him.
+Ozlem Bakır clicks "Emre Çalık" and goes to his profile page. She checks Emre Çalık's profile and follows him.
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-home.png" width="800"> 
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
 
@@ -12,9 +14,15 @@ Ozlem Bakır checks Emre Çalık's profile and follows him.
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 
 
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-follow.png" width="800"> 
+
 ## Scenario 2: Tag a piece of an article
 
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/TagAPiece.gif" width="800"> 
+Nick Berrick tags "the third highly pathogenic coronavirus" fragment on "Mechanisms of SARS-CoV-2 Transmission and Pathogenesis" article with "pathogenic-covid19" keyword.
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/tag-highlight.png" width="800"> 
+
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/tag-highlight-add-tag.png" width="800"> 
 
 
 ## Scenario 3: Suggestions based on tags

@@ -26,12 +26,12 @@
 14. Ozlem sees that text on button becomes "unfollow".
 
 **Acceptance Criteria**
-1. Ozlem sees profile page of Emre Çalık.
-2. Ozlem sees articles tagged by Emre Çalık.
-3. Ozlem sees Emre Çalık's recent activities.
-4. Ozlem sees Emre Çalık's followings.
-5. Ozlem sees Emre Çalık's followers.
-6. Ozlem sees "unfollow" button after clicking "follow" button. 
+1. User profile page is shown after clicking on user name.
+2. Tagged articles are shown on user profile page..
+3. Recent activities are shown on user profile page.
+4. Followings are shown as modal on user profile page.
+5. Followers are shown as modal on user profile page.
+6. Text on "follow" button changes as "unfollow" after it is clicked. 
 
 ***
 
@@ -39,27 +39,26 @@
 
 **User:** Nick<br>
 
-**Persona:** Nick Berrick is a sport scientist. He is working as a fitness instructor in a Sports Academy. He is a regular user of Wikode. While he was checking out a new article about ligaments, he found an interesting paragraph about knee fracture. Now he wants to tag that particular paragraph.<br>
+**Persona:** Nick Berrick is a medical researcher specialized on pathogenic coronaviruses. Recently, he has been investigating covid19.<br>
 
 **Preconditions:**
 1. Nick is logged in.
 2. Home page is displayed.
-3. The term "ligament" is searched. 
-4. Entered into the article.
 
 **Steps:**
-1. Nick highlights the paragraph.
-2. A little "Tag" button pops up.
-3. Nick clicks on the Tag button.
-4. Nick adds, title, description, and wikidata link and clicks add.
-5. Tagged paragraph is not highlighted.
-6. Tag is shown below.
+1. Nick writes "covid19" on search box.
+2. Nick clicks "search" button.
+3. Nick sees the article list.
+4. Nick clicks the first article of "COVID-19 in Latin America: The implications of the first confirmed case in Brazil.".
+5. Nick sees the article details.
+6. Nick highlights the text of "the third highly pathogenic coronavirus".
+7. Nick write "pathogenic-covid19" on "add Tags" text box and clicks "Save tags" button.
+8. Nick sees tag is saved and the text is highlighted.
 	
-
 **Acceptance Criteria**
-1. A tag button should pop up after highlight.
-2. After filling tag form, the tag should be seen on the article page.
-3. Tagged paragraph shoul be a a light highlight color.
+1. Article list is shown after "search" button is clicked.
+2. Article details are shown after an article is selected from the list.
+3. Highlighted text is saved with the tag after "Save tags" button is clicked.
 
 
 ***

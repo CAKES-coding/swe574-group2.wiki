@@ -2,7 +2,7 @@ Checkout the gifs and screenshots of early mockups.
 
 ## Scenario 1: See profile page of another user and follow.
 
-Ozlem Bakır is a Doctor of infectious diseases who is interested in covid19. Emre Çalık and Justin Martin are well-known researchers and published articles about covid19. Ozlem read those articles and finds them quite beneficial.
+Ozlem Bakır checks Emre Çalık's profile and follows him.
 
 <img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
 

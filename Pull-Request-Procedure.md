@@ -37,8 +37,8 @@ Revisit your code and changes to see if there is any duplicate code. If so, crea
 
 ## 7. Create pull request
 On GitHub, create the pull request from the feature branch to main branch.
-[feature branch] > [main branch]
-`feature/add-search-button` > `main`
+[feature branch] > [develop branch]
+`feature/add-search-button` > `develop`
 Resolve any merge conflict before asking for PR.
 
 ## 8. Add reviewer the pull request

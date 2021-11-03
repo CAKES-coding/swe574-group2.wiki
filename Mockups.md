@@ -4,17 +4,7 @@ Checkout the gifs and screenshots of early mockups.
 
 Ozlem Bakır clicks "Emre Çalık" and goes to his profile page. She checks Emre Çalık's profile and follows him.
 
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-home.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-taggedArticles.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-recentActivities.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followings.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-followers.png" width="800"> 
-
-<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails-follow.png" width="800"> 
+<img src="https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/Mockups/user-details/userDetails.gif" width="800"> 
 
 ## Scenario 2: Tag a piece of an article
 

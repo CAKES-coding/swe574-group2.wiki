@@ -27,7 +27,7 @@
 
 **Acceptance Criteria**
 1. User profile page is shown after clicking on user name.
-2. Tagged articles are shown on user profile page..
+2. Tagged articles are shown on user profile page.
 3. Recent activities are shown on user profile page.
 4. Followings are shown as modal on user profile page.
 5. Followers are shown as modal on user profile page.
@@ -44,21 +44,19 @@
 **Preconditions:**
 1. Nick is logged in.
 2. Home page is displayed.
+3. Nick writes "covid19" on search box.
+4. Nick clicks "search" button.
+5. Nick sees the article list.
+6. Nick clicks the first article which is "COVID-19 in Latin America: The implications of the first confirmed case in Brazil.".
 
 **Steps:**
-1. Nick writes "covid19" on search box.
-2. Nick clicks "search" button.
-3. Nick sees the article list.
-4. Nick clicks the first article of "COVID-19 in Latin America: The implications of the first confirmed case in Brazil.".
-5. Nick sees the article details.
-6. Nick highlights the text of "the third highly pathogenic coronavirus".
-7. Nick writes "covid19 pathology" on "add Tags" text box and clicks "Save tags" button.
-8. Nick sees tag is saved and the text is highlighted.
+1. Nick sees the article details such as title, authors, abstract, keywords, tags.
+2. Nick highlights the text of "the third highly pathogenic coronavirus".
+3. Nick writes "covid19 pathology" on "add Tags" text box and clicks "Save tags" button.
+4. Nick sees tag is saved and the text is highlighted.
 	
 **Acceptance Criteria**
-1. Article list is shown after "search" button is clicked.
-2. Article details are shown after an article is selected from the list.
-3. Highlighted text is saved with the tag after "Save tags" button is clicked.
+1. Highlighted text is saved with the tag after "Save tags" button is clicked.
 
 
 ***
@@ -68,7 +66,7 @@
 
 **User:** Kaan
 
-**Persona:** Kaan is a researcher specialized on coronaviruses. Recently, he has been investigating covid19 effects in South America. Kamil Kazan and Kazım Yayan are other researchers who use "covid19" and "South America" keywords to tag some articles.
+**Persona:** Kaan is a researcher specialized on coronaviruses. Recently, he has been investigating covid19 effects in South America. Kamil Kazan and Kazım Yayan are other researchers who previously used "covid19" and "South America" keywords to tag some articles.
 
 **Preconditions:**
 1. Kaan is logged in.

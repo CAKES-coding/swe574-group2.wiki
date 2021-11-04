@@ -110,7 +110,7 @@
 ***
 
 
-### Scenario 5: [Aydın upvotes/downvotes a tag](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-5-ayd%C4%B1n-upvotes-and-downvotes-a-tag)
+### Scenario 5: [Aydın upvotes and downvotes a tag](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-5-ayd%C4%B1n-upvotes-and-downvotes-a-tag)
 
 **User:** Aydın
 

@@ -1,4 +1,4 @@
-### Scenario 1: See profile page of another user and follow.
+### Scenario 1: [See profile page of another user and follow.](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-1-see-profile-page-of-another-user-and-follow)
 
 **User:** Ozlem<br>
 
@@ -35,7 +35,7 @@
 
 ***
 
-### Scenario 2: Tag a piece of an article.
+### Scenario 2: [Tag a piece of an article.](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-2-tag-a-piece-of-an-article)
 
 **User:** Nick<br>
 
@@ -62,7 +62,7 @@
 ***
 
 
-### Scenario 3: Suggestions based on tags and tagged articles
+### Scenario 3: [Suggestions based on tags and tagged articles](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-3-suggestions-based-on-tags)
 
 **User:** Kaan
 
@@ -86,8 +86,7 @@
 ***
 
 
-### Scenario 4: Cenk search for article and filter in detail
-
+### Scenario 4: [Cenk search for article and filter in detail](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-4-cenk-searches-for-specific-articles-and-filter-in-detail)
 **User:** Cenk
 
 **Persona:** An endocrinologist specializing in diabetes, and he passionately follows Prof. Dr. Richard Patterson's articles. 
@@ -111,7 +110,7 @@
 ***
 
 
-### Scenario 5: Aydın upvotes/downvotes a tag
+### Scenario 5: [Aydın upvotes/downvotes a tag](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-5-ayd%C4%B1n-upvotes-and-downvotes-a-tag)
 
 **User:** Aydın
 

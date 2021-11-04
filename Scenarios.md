@@ -62,7 +62,7 @@
 ***
 
 
-### Scenario 3: [Suggestions based on tags and tagged articles](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-3-suggestions-based-on-tags)
+### Scenario 3: [Suggestions based on tags and tagged articles](https://github.com/CAKES-coding/swe574-group2/wiki/Mockups#scenario-3-suggestions-based-on-tags-and-tagged-articles)
 
 **User:** Kaan
 

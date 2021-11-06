@@ -28,9 +28,9 @@ Below are the handsome gentlemen that will make this possible:
 
 * 🍰 **C** an Dayan (**Project Manager)**
 * 🍰 **A** nıl Turan
-* 🍰 **K** enan Kural
+* 🍰 **K** enan Kural (**Project Communicator**)
 * 🍰 **E** mre Çalık
-* 🍰 **S** emih Solmaz (**Project Communicator**)
+* 🍰 **S** emih Solmaz 
 
 ***
 

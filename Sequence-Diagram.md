@@ -1,15 +1,15 @@
 ## Article search and filter
 
-![](https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/SequenceDiagramsWikode-ArticleSearchAndFilter.png)
+![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/SequenceDiagramsWikode-ArticleSearchAndFilter_V2.png)
 
 
 ## Partially tag an article
 
-![](https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/SequenceDiagramsWikode-PartiallyTagArticle.png)
+![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/SequenceDiagramsWikode-PartiallyTagArticle_V2.png)
 
 
 ## Suggestions
-![](https://raw.githubusercontent.com/CAKES-coding/swe574-group2/develop/external_resources/SequenceDiagramsWikode-Suggestions.png)
+![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/SequenceDiagramsWikode-Suggestions_V2.png)
 
 
 

@@ -10,7 +10,7 @@
 | **Task** | **Type of work**  | **Duration (Hour)** | **Week** |
 |:---------|------------------:|--------------------:|---------:|
 | #4 Create a README.md file  | Documentation | 1 | 1 | 
-| #15 Integrate CI/CD with GitHub action | Infrastructure | 4 | 4 | 
+| #15 Integrate CI/CD with GitHub action | Infrastructure | 4 | 2 | 
 | #25 Build the project to the Azure machine | Infrastructure | 1 | 3 | 
 | #43 Enhance PR Procedure | Documentation | 2 | 4 | 
 

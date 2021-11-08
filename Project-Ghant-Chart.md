@@ -1,0 +1,1 @@
+![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/ProjectGhantChart.png?raw=true)

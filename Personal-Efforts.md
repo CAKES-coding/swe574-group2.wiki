@@ -95,6 +95,7 @@
 
 | **Task** | **Type of work**  | **Duration (Hour)** | **Week** |
 |:---------|------------------:|--------------------:|---------:|
+| # Team Meeting #1 | Meeting | 1 | 1 | 
 | # Team Meeting #2 | Meeting | 2 | 1 | 
 | # Team Meeting #3 | Meeting | 2 | 2 | 
 | # Team Meeting #4 | Meeting | 2 | 2 | 
@@ -102,7 +103,6 @@
 | # Team Meeting #6 | Meeting | 2 | 3 | 
 | # Team Meeting #7 | Meeting | 2 | 4 | 
 | # Team Meeting #8 | Meeting | 2 | 4 | 
-| #2 Team Meeting #1 | Meeting | 1 | 1 | 
 | #17 Elicitate Requirements | Requirements | 2 | 2 | 
 | #18 Prepare Scenarios | Documentation | 2.5 | 2 | 
 | #27 Prepare the sequence diagrams for scenarios | Documentation | 3 | 3 | 

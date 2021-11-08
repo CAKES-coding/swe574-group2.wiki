@@ -4,14 +4,14 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 
 | Number of tasks | Total Duration (Hour) | Total Weeks |
 |:---------------:|:---------------------:|:-----------:|
-| 15 | 15.5 | 2 | 
+| 32 | 72.5 | 4 | 
 
 
 
 | **Task** | **Type of work**  | **Duration (Hour)** | **Assignee** | **Week** |
 |:---------|------------------:|--------------------:|--------------|---------:|
 | #1 Summarize the weekly effort | Documentation | 0.5 | Can | 1 | 
-| #2 Meet with the group | Meeting | 1 | Everyone | 1 | 
+| #2 Team Meeting #1 | Meeting | 1 | Everyone | 1 | 
 | #3 Issue procedure and workflow | Documentation | 1.5 | Semih | 1 | 
 | #4 Create a README.md file  | Documentation | 1 | Anıl | 1 | 
 | #5 Create Labels | Infrastructure | 0.5 | Emre | 1 | 
@@ -20,8 +20,32 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 | #8 Project Responsibilities | Documentation | 0.5 | Can | 1 | 
 | #11 Add bug report and feature issue templates | Infrastructure | 0.5 | Can | 1 | 
 | #13 Add code of conduct | Documentation | 0.5 | Can | 1 | 
+| # Team Meeting #2 | Meeting | 2 | Everyone | 1 | 
 | #14 Setup project | Infrastructure | 2 | Can, Semih | 2 | 
 | #16 Extend Readme | Documentation | 1 | Kenan | 2 | 
 | #17 Elicitate Requirements | Requirements | 2 | Everyone | 2 | 
 | #18 Prepare Scenarios | Documentation | 2.5 | Everyone | 2 | 
-| #20 Improve .gitignore | Infrastructure | 0.5 | Can | 2 | 
+| #19 Improve .gitignore | Infrastructure | 0.5 | Can | 2 | 
+| #14 Setup project | Infrastructure | 0.5 | Semih | 2 | 
+| # Team Meeting #3 | Meeting | 2 | Everyone | 2 | 
+| # Team Meeting #4 | Meeting | 2 | Everyone | 2 | 
+| #20 Create a DockerHub account for the project | Infrastructure | 0.5 | Semih | 3 | 
+| #32 Change library name | Infrastructure | 0.5 | Can | 3 | 
+| #30 Create tagList and tagDetail mockup. | Requirements | 4 | Can | 3 | 
+| #25 Build the project to the Azure machine | Infrastructure | 1 | Anıl | 3 | 
+| #27 Prepare the sequence diagrams for scenarios | Documentation | 3 | Everyone | 3 | 
+| #36 Create userDetails page mockup | Requirements | 5 | Emre | 3 | 
+| #26 Create searchFilter page mockup | Requirements | 5 | Kenan | 3 | 
+| #26 Create homePage mockup | Requirements | 1 | Semih | 3 | 
+| #14 Project Setup | Infrastructure | 3 | Kenan | 3 | 
+| # Team Meeting #5 | Meeting | 2 | Everyone | 3 | 
+| # Team Meeting #6 | Meeting | 2 | Everyone | 3 | 
+| #15 Integrate CI/CD with GitHub action | Infrastructure | 4 | Anıl | 4 | 
+| #33 Add Dockerfile to the project | Infrastructure | 3 | Semih | 4 | 
+| #44 Setup the code base | Feature | 3 | Semih | 4 | 
+| #43 Enhance PR Procedure | Documentation | 2 | Anıl | 4 | 
+| #42 Updating sequence diagrams | Desing | 3 | Kenan | 4 | 
+| # Meeting Notes  | Documentation | 0.5 | Kenan | 4 | 
+| #44 Set up codebase locally | Infrastructure | 2 | Kenan | 4 | 
+| # Team Meeting #7 | Meeting | 2 | Everyone | 4 | 
+| # Team Meeting #8 | Meeting | 2 | Everyone | 4 | 

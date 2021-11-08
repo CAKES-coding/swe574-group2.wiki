@@ -41,9 +41,7 @@
 
 ## :office: Project Management
 
-Project Design
-
-Project Execution Plan
+[Project Ghant Chart](Project-Ghant-Chart)
 
 
 ## :chart_with_upwards_trend: Meetings

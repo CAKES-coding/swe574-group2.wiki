@@ -61,7 +61,7 @@
 
 [Team Meeting #8 (06.11.2021)](https://github.com/CAKES-coding/swe574-group2/wiki/Team-Meeting-%238-(06.11.2021))
 
-[Team Meeting #9 (06.11.2021)](https://github.com/CAKES-coding/swe574-group2/wiki/Team-Meeting-%239-(08.11.2021))
+[Team Meeting #9 (08.11.2021)](https://github.com/CAKES-coding/swe574-group2/wiki/Team-Meeting-%239-(08.11.2021))
 
 
 ## :stopwatch: Weekly Efforts

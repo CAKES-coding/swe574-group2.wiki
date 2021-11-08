@@ -1,6 +1,6 @@
 ## Article search and filter
 
-![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/SequenceDiagramsWikode-ArticleSearchAndFilter_V2.png)
+![](https://github.com/CAKES-coding/swe574-group2/blob/develop/external_resources/SequenceDiagramsWikode-ArticleSearchAndFilter_V3.png)
 
 
 ## Partially tag an article

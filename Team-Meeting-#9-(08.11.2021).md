@@ -26,7 +26,7 @@ Action Plan
 
 
 
-Meeting info
+**Meeting info**
 
     Location: Zoom Meet
     Date: 08.11.2021

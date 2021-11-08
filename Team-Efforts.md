@@ -4,7 +4,7 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 
 | Number of tasks | Total Duration (Hour) | Total Weeks |
 |:---------------:|:---------------------:|:-----------:|
-| 35 | 79 | 4 | 
+| 35 | 83 | 4 | 
 
 
 
@@ -47,8 +47,8 @@ Team members shall enter their efforts until 20:00 on every Sunday.
 | #44 Setup the code base | Feature | 3 | Semih | 4 | 
 | #44 Set up codebase locally | Infrastructure | 2 | Kenan | 4 | 
 | #45 Create a draft ghant chart | Documentation | 2 | Can | 4 | 
-| #46 Make scenarios more specific | Requirements | 2 | Emre | 4 | 
-| #47 Update the mockups | Requirements | 2 | Emre | 4 | 
+| #46 Make scenarios more specific | Requirements | 4 | Emre | 4 | 
+| #47 Update the mockups | Requirements | 4 | Emre | 4 | 
 | #48 Add Milestones | Documentation | 1 | Can | 4 | 
 | # Team Meeting #7 | Meeting | 2 | Everyone | 4 | 
 | # Team Meeting #8 | Meeting | 2 | Everyone | 4 | 

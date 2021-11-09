@@ -10,8 +10,6 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 - The activity type is like.
 
 ### Possible activities of Wikode
-* Search articles
-* Filter article list
 * View article
 * Tag article
 * Tag a piece of article
@@ -22,9 +20,32 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 
 **Below projections are filtered from all possibilities in regard of possible actions in the project.**
 
-## 1- Object
-Primary base type for the vocabulary.
+## 1- Actor
+Possible objects: User.
+
+An actor _must_ have a **type**, one of the below:
+* Person: Any user will have this type.
+
+An actor might have some properties.
+* name: The name of the user.
+
+## 2- Object
+Possible objects: Tag, Article, User.
+
 An object _must_ have a **type**, one of the below:
+* Article: Any article object will have this type.
+* Profile: Any user object will have this type.
+* Note: Any tag object will have this type.
+
+An object might have some properties, depending on its type.
 * content: If a partial piece is tagged, the content should be the piece.
 * name: Any followed/viewed user name, viewed/tagged article title, up/downvoted tag name etc.
-* url: Any filtered list should be presented with query url.
+
+## 3- Activity
+Possible activities: View, Follow, Tag, Upvote, Downvote.
+An activity _must_ have a **type**, one of the below:
+* Follow
+* View
+* Like: Upvote
+* Dislike: Downvote
+* Add: Tag

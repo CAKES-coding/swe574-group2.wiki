@@ -8,21 +8,27 @@ Attendees:
 
 Agenda
 
-* Review all tasks to see the status of them
-* Create an action plan for Monday class
-* Check each requirement to update the status
+* Discuss the draft Gantt chart
+* Issues to align with milestones
+* Corrected diagrams
+* Corrected scenarios
 
 Meeting Notes
 
-* When we suggest articles citation and recency are two different important aspect to be considered.
-* PR Procedure was discussed again with the team and a simulation was performed
+* New issues has been added to support milestones
+* Register and login screen will be finished
+* Scenario and mockup for annotation will be added
+* Tag model will be created
+* First milestone to be presented will be Search and View Article
 
 
 Action Plan
 
 | Action |Owner | 
 |:----------------------|-------------------|
-| # We will | asd | 
+| Register and login screen will be ready | Semih | 
+| Tag model will be created | Anıl | 
+
 
 
 

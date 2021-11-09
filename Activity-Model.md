@@ -9,6 +9,17 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 - The object is movie, objet summary is movie name.
 - The activity type is like.
 
+### Possible activities of Wikode
+* Search articles
+* Filter article list
+* View article
+* Tag article
+* Tag a piece of article
+* Follow user
+* View user
+* Upvote a tag
+* Downvote a tag
+
 ## 1- Object
 Primary base type for the vocabulary.
 An object _must_ have a **type**, one of the below:

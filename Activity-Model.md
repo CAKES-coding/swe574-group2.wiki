@@ -20,35 +20,11 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 * Upvote a tag
 * Downvote a tag
 
+**Below projections are filtered from all possibilities in regard of possible actions in the project.**
+
 ## 1- Object
 Primary base type for the vocabulary.
 An object _must_ have a **type**, one of the below:
-* attachment
-* attributedTo
-* audience
-* content 
-* context 
-* contentMap 
-* name 
-* nameMap 
-* endTime 
-* generator 
-* icon 
-* image 
-* inReplyTo 
-* location 
-* preview 
-* published 
-* replies 
-* startTime 
-* summary 
-* summaryMap 
-* tag 
-* updated 
-* url 
-* to 
-* bto 
-* cc 
-* bcc 
-* mediaType 
-* duration
+* content: If a partial piece is tagged, the content should be the piece.
+* name: Any followed/viewed user name, viewed/tagged article title, up/downvoted tag name etc.
+* url: Any filtered list should be presented with query url.

@@ -41,7 +41,7 @@
 
 ## :office: Project Management
 
-[Project Ghant Chart](Project-Ghant-Chart)
+[Project Gantt Chart](Project-Gantt-Chart)
 
 
 ## :chart_with_upwards_trend: Meetings

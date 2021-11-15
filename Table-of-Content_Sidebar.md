@@ -38,6 +38,8 @@
 
 [Class Diagram](Class-Diagram)
 
+[Activity Model](Activity-Model)
+
 
 ## :office: Project Management
 

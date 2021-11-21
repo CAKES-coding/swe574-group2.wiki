@@ -40,6 +40,27 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
   }
 }
 ```
+### Example 2 json-ld
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Joshua followed Prof. Turan",
+  "type": "Follow",
+  "published": "2021-11-21T16:01:50Z",
+  "actor": {
+   "type": "Person",
+   "id": "http://www.wicode.com/user/1234",
+   "name": "Joshua Stone",
+   "url": "http://www.wicode.com/user/1234",
+  },
+  "object" : {
+   "id": "http://www.wicode.com/user/5678",
+   "type": "Person",
+   "url": "http://www.wicode.com/user/5678",
+   "name": "Prof. Sinan Turan"
+  }
+}
+```
 
 ### Possible activities of Wikode
 * View article

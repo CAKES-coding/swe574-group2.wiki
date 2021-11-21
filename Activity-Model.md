@@ -10,7 +10,8 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 - The activity type is like.
 
 ### Example 1 json-ld
-`{
+```
+{
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Martin added an article to his blog",
   "type": "Add",
@@ -37,7 +38,8 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
    "type": "OrderedCollection",
    "name": "Martin's Blog"
   }
-}`
+}
+```
 
 ### Possible activities of Wikode
 * View article

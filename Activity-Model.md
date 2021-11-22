@@ -105,6 +105,7 @@ An actor _must_ have a **type**, one of the below:
 
 An actor might have some properties.
 * name: The name of the user.
+* id/url: The profile URL of the user within Wikode.
 
 ## 2- Object
 Possible objects: Tag, Article, User.
@@ -112,17 +113,16 @@ Possible objects: Tag, Article, User.
 An object _must_ have a **type**, one of the below:
 * Article: Any article object will have this type.
 * Profile: Any user object will have this type.
-* Note: Any tag object will have this type.
 
 An object might have some properties, depending on its type.
 * content: If a partial piece is tagged, the content should be the piece.
 * name: Any followed/viewed user name, viewed/tagged article title, up/downvoted tag name etc.
+* id/url: The profile URL of the article/profile within Wikode.
 
 ## 3- Activity
-Possible activities: View, Follow, Tag, Upvote, Downvote.
+Possible activities: View, Follow, Upvote, Downvote.
 An activity _must_ have a **type**, one of the below:
 * Follow
 * View
 * Like: Upvote
 * Dislike: Downvote
-* Add: Tag

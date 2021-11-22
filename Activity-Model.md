@@ -62,6 +62,23 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 }
 ```
 
+### Web Annotation Example json-ld
+```
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://wicode.com/tag/123", // id of the tag
+  "type": "Annotation",
+  "body": {
+      "type": "TextualBody",
+      "purpose": "tagging",
+      "value": "piece of article"
+  },
+  "target": {
+    "id": "http://wicode.com/article/123",
+    "type": "Text"
+  }
+}
+```
 ### Possible activities of Wikode
 * View article
 * Tag article

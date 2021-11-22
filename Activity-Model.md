@@ -68,11 +68,18 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://wikode.com/tag/123", // id of the tag
   "type": "Annotation",
-  "body": {
+  "body": [
+    {
       "type": "TextualBody",
       "purpose": "tagging",
-      "value": "piece of article"
-  },
+      "value": "tag1"
+    },
+    {
+      "type": "TextualBody",
+      "value": "a piece of article",
+      "purpose": "describing"
+    }
+  ],
   "target": {
     "id": "http://wikode.com/article/123",
     "type": "Text"

@@ -49,14 +49,14 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
   "published": "2021-11-21T16:01:50Z",
   "actor": {
    "type": "Person",
-   "id": "http://www.wicode.com/user/1234",
+   "id": "http://www.wikode.com/user/1234",
    "name": "Joshua Stone",
-   "url": "http://www.wicode.com/user/1234",
+   "url": "http://www.wikode.com/user/1234",
   },
   "object" : {
-   "id": "http://www.wicode.com/user/5678",
+   "id": "http://www.wikode.com/user/5678",
    "type": "Person",
-   "url": "http://www.wicode.com/user/5678",
+   "url": "http://www.wikode.com/user/5678",
    "name": "Prof. Sinan Turan"
   }
 }
@@ -66,7 +66,7 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
 ```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://wicode.com/tag/123", // id of the tag
+  "id": "http://wikode.com/tag/123", // id of the tag
   "type": "Annotation",
   "body": {
       "type": "TextualBody",
@@ -74,7 +74,7 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
       "value": "piece of article"
   },
   "target": {
-    "id": "http://wicode.com/article/123",
+    "id": "http://wikode.com/article/123",
     "type": "Text"
   }
 }

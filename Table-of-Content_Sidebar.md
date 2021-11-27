@@ -45,6 +45,8 @@
 
 [Project Gantt Chart](Project-Gantt-Chart)
 
+[Milestones](Milestones)
+
 
 ## :chart_with_upwards_trend: Meetings
 [Team Meeting #1 (12.10.2021)](https://github.com/active-sludge/swe574-group2/wiki/Team-Meeting-%231-(12.10.2021))

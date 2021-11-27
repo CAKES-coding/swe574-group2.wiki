@@ -72,17 +72,16 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
     {
       "type": "TextualBody",
       "purpose": "tagging",
-      "value": "tag1"
-    },
-    {
-      "type": "TextualBody",
-      "value": "a piece of article",
-      "purpose": "describing"
+      "value": "covid"
     }
   ],
   "target": {
-    "id": "http://wikode.com/article/123",
-    "type": "Text"
+    "source": "http://wikode.com/article/123",
+    "selector": {
+      "type": "TextPositionSelector",
+      "start": 32,
+      "end": 76
+    }
   }
 }
 ```

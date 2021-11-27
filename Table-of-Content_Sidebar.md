@@ -45,7 +45,10 @@
 
 [Project Gantt Chart](Project-Gantt-Chart)
 
-[Milestones](Milestones)
+
+## 🏆 Milestone Reports
+
+[Milestone Report #1 (27.11.2021)](Milestone-Report-1-(27.11.2021))
 
 
 ## :chart_with_upwards_trend: Meetings

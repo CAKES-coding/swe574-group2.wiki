@@ -119,9 +119,10 @@ An object might have some properties, depending on its type.
 * id/url: The profile URL of the article/profile within Wikode.
 
 ## 3- Activity
-Possible activities: View, Follow, Upvote, Downvote.
+Possible activities: View, Follow, Upvote, Downvote, Unfollow.
 An activity _must_ have a **type**, one of the below:
 * Follow
+* Unfollow
 * View
 * Like: Upvote
 * Dislike: Downvote

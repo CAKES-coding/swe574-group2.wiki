@@ -4,7 +4,7 @@
 The team was tired. Some of the members had some medical issues with their family members. It was a hard week. Nonetheless, we are on the track.  
 
 
-| Due by               | November 07, 2021 |
+| Due by               | December 07, 2021 |
 |:---------------------|------------------:|
 | Last issue merged on | |
 

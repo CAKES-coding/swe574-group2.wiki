@@ -9,9 +9,9 @@ The team was courageous toward the future since we laid down most of the issues 
 | Last issue merged on | November 20, 2021 |
 
 
-👈 Preceding milestone: [Search and view an article](https://github.com/CAKES-coding/swe574-group2/milestone/7)
+👈 Preceding milestone: [Search and view an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/7)
 
-👉 Succeeding milestone: [Tag a piece of an article](https://github.com/CAKES-coding/swe574-group2/milestone/5)
+👉 Succeeding milestone: [Tag a piece of an article (60%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
 
 ### Issues:
 - ✅ [#76 Add filtering for article search](https://github.com/CAKES-coding/swe574-group2/issues/76)

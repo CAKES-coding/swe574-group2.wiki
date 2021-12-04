@@ -17,8 +17,8 @@ The team was tired. Some of the members had some medical issues with their famil
 - ✅ [#74 Research w3 annotation model for tagging (annotation)](https://github.com/CAKES-coding/swe574-group2/issues/74)
 - ✅ [#73 Add examples to activity stream wiki page](https://github.com/CAKES-coding/swe574-group2/issues/73)
 - ✅ [#88 Fix wiki item fetch dropdown](https://github.com/CAKES-coding/swe574-group2/issues/88)
-- ⛔️ [# issue]()
-- ⛔️ [# issue]()
+- ⛔️ [#67 Tag the whole article](https://github.com/CAKES-coding/swe574-group2/issues/67)
+- ⛔️ [#68 Tag a fragment of an article](https://github.com/CAKES-coding/swe574-group2/issues/68)
 
 ### Discussions
 - Azure cloud's credit is finished. Where should we migrate our web app?

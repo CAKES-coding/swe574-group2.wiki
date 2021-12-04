@@ -37,7 +37,7 @@ The team was tired. Some of the members had some medical issues with their famil
 - Article Manager was solid. It didn't cause us any problem.
 
 #### 😔 Sad
-- We all missed didn't enter our efforts to excel on time. We have to enter them as soon as we are done with an issue.
+- Except Emre, we all missed didn't enter our efforts to excel on time. We have to enter them as soon as we are done with an issue.
 
 
 

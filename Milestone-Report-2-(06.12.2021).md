@@ -1,4 +1,4 @@
-# Tag a piece of an article (60%)
+# Tag a fragment of an article (60%)
 
 ### Morale: 😩
 The team was tired. Some of the members had some medical issues with their family members. It was a hard week. Nonetheless, we are on the track.  
@@ -14,8 +14,11 @@ The team was tired. Some of the members had some medical issues with their famil
 👉 Succeeding milestone: [Suggest an Article & User (0%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
 ### Issues:
-- ✅ [# issue]()
-- ✅ [# issue]()
+- ✅ [#74 Research w3 annotation model for tagging (annotation)](https://github.com/CAKES-coding/swe574-group2/issues/74)
+- ✅ [#73 Add examples to activity stream wiki page](https://github.com/CAKES-coding/swe574-group2/issues/73)
+- ✅ [#88 Fix wiki item fetch dropdown](https://github.com/CAKES-coding/swe574-group2/issues/88)
+- ⛔️ [# issue]()
+- ⛔️ [# issue]()
 
 ### Discussions
 - Azure cloud's credit is finished. Where should we migrate our web app?
@@ -26,7 +29,13 @@ The team was tired. Some of the members had some medical issues with their famil
 -
 
 ### Lessons learned: 
-- Having environment variables on GitHub, made the cloud transition job fairly easier.
+
+#### 😡 Mad
+
+#### 😊 Glad
+
+#### 😔 Sad
+
 
 
 

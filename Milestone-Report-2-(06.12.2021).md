@@ -22,17 +22,17 @@ The team was tired. Some of the members had some medical issues with their famil
 5. ⛔️ [#68 Tag a fragment of an article](https://github.com/CAKES-coding/swe574-group2/issues/68)
 
 
-### 💬 Discussions
+### 💬 Discussions:
 - Azure cloud's credit is finished. Where should we migrate our web app?
 - How is the activity model is going to be stored on the database?
 
 
-### 𝌢 Decisions
+### 𝌢 Decisions:
 - We decided to migrate to the Google Cloud. The transition was pretty smooth. 
 - We modeled an activity's each parameter as a column in the database. Included that a JSON parameter that holds the whole activity JSON. We thought this will be much more efficient.
 
 
-### 🔭 Observations
+### 🔭 Observations:
 - Comparing to the last milestone, we had more issues for this milestone.
 - We had extra feature requests.
 

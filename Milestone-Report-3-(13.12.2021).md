@@ -9,7 +9,7 @@
 | Last issue merged on | |
 
 
-👈 Preceding milestone: [Search and filter for articles (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/8)
+👈 Preceding milestone: [Tag a fragment of an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
 
 👉 Succeeding milestone: [Suggest an Article & User (50%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
@@ -29,30 +29,23 @@
 
 ### 💬 Discussions:
 - Azure cloud's credit is finished. Where should we migrate our web app?
-- How is the activity model is going to be stored on the database?
 
 
 ### 𝌢 Decisions:
 - We decided to migrate to the Google Cloud. The transition was pretty smooth for us. 
-- We modeled an activity's each parameter as a column in the database. Included that a JSON parameter that holds the whole activity JSON. We thought this will be much more efficient.
 
 
 ### 🔭 Observations:
 - Comparing to the last milestone, we solved 5 more issues.
-- DB on VM had to be dropped and rebuild after model changes/migrations. We handled it manually. We may want to consider an automated way to do this.
-- We had an extra meeting for a PR this Sunday. We had to solve the conflicts together. Every added feature makes the code more complicated. We may have to do these PR meetings regularly.
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- The issue board is not active as much as we want. Done issues are not progressed, or issues are standing still on a column. After an issue is reviewed and completed, the Reviewer shall close the issue and move it to the Done column. If the issue needs more work, it should be taken to the In progress column, and assigned back to the original issue owner, and waited for review again.
+- The issue board is not active as much as we want. Done issues are not progressed,
 
 #### 😊 Glad
-- Article Manager was solid. It didn't cause us any problem for saving or getting articles.
-- Anil's work on Activity Manager is admirable. Activity Model is done with whole considerations. We shall see its worth when we integrate it with other modules though.
-- We finished on time. We tested on production as we promised last week.
-- Improved milestone report provide us further visibility for our work.
+- Article Manager was solid. It didn't caus
 
 #### 😔 Sad
 - Except Emre, we didn't enter our efforts on time. We have to enter them as soon as we are done with an issue.

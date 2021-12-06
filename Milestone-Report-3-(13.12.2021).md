@@ -1,12 +1,12 @@
-# [Tag a fragment of an article](https://github.com/CAKES-coding/swe574-group2/milestone/5) (100% 🏆)
+# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (100% 🏆)
 
-### Morale: 😩
-The team was tired. Some of the members had some medical issues with their family members. It was a hard week. Nonetheless, we are on the track. We experienced some bugs.
+### Morale: 
+.
 
 
-| Due by               | December 07, 2021 |
+| Due by               | December 20, 2021 |
 |:---------------------|------------------:|
-| Last issue merged on | December 05, 2021 |
+| Last issue merged on | |
 
 
 👈 Preceding milestone: [Search and filter for articles (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/8)

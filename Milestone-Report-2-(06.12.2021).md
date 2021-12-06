@@ -33,7 +33,7 @@ The team was tired. Some of the members had some medical issues with their famil
 
 
 ### 𝌢 Decisions:
-- We decided to migrate to the Google Cloud. The transition was pretty smooth. 
+- We decided to migrate to the Google Cloud. The transition was pretty smooth for us. 
 - We modeled an activity's each parameter as a column in the database. Included that a JSON parameter that holds the whole activity JSON. We thought this will be much more efficient.
 
 
@@ -52,6 +52,7 @@ The team was tired. Some of the members had some medical issues with their famil
 - Article Manager was solid. It didn't cause us any problem for saving or getting articles.
 - Anil's work on Activity Manager is admirable. Activity Model is done with whole considerations. We shall see its worth when we integrate it with other modules though.
 - We finished on time. We tested on production as we promised last week.
+- Improved milestone report provide us further visibility for our work.
 
 #### 😔 Sad
 - Except Emre, we didn't enter our efforts on time. We have to enter them as soon as we are done with an issue.

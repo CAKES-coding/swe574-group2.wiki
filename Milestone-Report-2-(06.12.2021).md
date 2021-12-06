@@ -38,7 +38,7 @@ The team was tired. Some of the members had some medical issues with their famil
 
 
 ### 🔭 Observations:
-- Comparing to the last milestone, we solved 5 more issues. We had extra feature requests.
+- Comparing to the last milestone, we solved 5 more issues.
 - DB on VM had to be dropped and rebuild after model changes/migrations. We handled it manually. We may want to consider an automated way to do this.
 - We had an extra meeting for a PR this Sunday. We had to solve the conflicts together. Every added feature makes the code more complicated. We may have to do these PR meetings regularly.
 

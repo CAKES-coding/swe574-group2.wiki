@@ -1,12 +1,14 @@
 # [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (30% 🏆)
 
-### Morale: 
-.
+### Morale: 💪 
+The team has energy. We are glad to learn a lot of things throughout the project. We also carry the optimism that comes with it.
+We can see the end of the project. 
+
 
 
 | Due by               | December 20, 2021 |
 |:---------------------|------------------:|
-| Last issue merged on | |
+| Last issue merged on | - |
 
 
 👈 Preceding milestone: [Tag a fragment of an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
@@ -28,27 +30,29 @@
 
 
 ### 📈 Workflow
-[![](https://mermaid.ink/img/eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNjcgVGFnIHRoZSB3aG9sZSBhcnRpY2xlOiAyMDIxLTExLTMwICwgM2RcbiAgICAgICAgNjggVGFnIGEgZnJhZ21lbnQgb2YgYW4gYXJ0aWNsZTogYTIsIDIwMjEtMTItMDIsIDNkXG4gICAgICAgIDczIEFkZCBleGFtcGxlcyB0byBhY3Rpdml0eSBzdHJlYW0gd2lraSBwYWdlOiBhMywgMjAyMS0xMi0wMSwgM2RcbiAgICAgICAgNzQgUmVzZWFyY2ggdzMgYW5ub3RhdGlvbiBtb2RlbCBmb3IgdGFnZ2luZyAoYW5ub3RhdGlvbik6IGE0LCAyMDIxLTExLTE0LCAyMWRcbiAgICAgICAgODggRml4IHdpa2kgaXRlbSBmZXRjaCBkcm9wZG93bjogYTUsIDIwMjEtMTEtMzAsIDJkXG4gICAgICAgIDEwNiBGZWF0dXJlL3RhZyBmcmFnbWVudCBvZiBhcnRpY2xlW1BSXTogYTYsIDIwMjEtMTItMDQsIDFkXG4gICAgICAgIDEwOSBWTSBkYiBjb25maWd1cmF0aW9uczogYTcsIDIwMjEtMTItMDQsIDFkIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRhcmsifSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNjcgVGFnIHRoZSB3aG9sZSBhcnRpY2xlOiAyMDIxLTExLTMwICwgM2RcbiAgICAgICAgNjggVGFnIGEgZnJhZ21lbnQgb2YgYW4gYXJ0aWNsZTogYTIsIDIwMjEtMTItMDIsIDNkXG4gICAgICAgIDczIEFkZCBleGFtcGxlcyB0byBhY3Rpdml0eSBzdHJlYW0gd2lraSBwYWdlOiBhMywgMjAyMS0xMi0wMSwgM2RcbiAgICAgICAgNzQgUmVzZWFyY2ggdzMgYW5ub3RhdGlvbiBtb2RlbCBmb3IgdGFnZ2luZyAoYW5ub3RhdGlvbik6IGE0LCAyMDIxLTExLTE0LCAyMWRcbiAgICAgICAgODggRml4IHdpa2kgaXRlbSBmZXRjaCBkcm9wZG93bjogYTUsIDIwMjEtMTEtMzAsIDJkXG4gICAgICAgIDEwNiBGZWF0dXJlL3RhZyBmcmFnbWVudCBvZiBhcnRpY2xlW1BSXTogYTYsIDIwMjEtMTItMDQsIDFkXG4gICAgICAgIDEwOSBWTSBkYiBjb25maWd1cmF0aW9uczogYTcsIDIwMjEtMTItMDQsIDFkIiwibWVybWFpZCI6IntcbiAgXCJ0aGVtZVwiOiBcImRhcmtcIlxufSIsInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)
+[![](https://mermaid.ink/img/eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiAyMDIxLTEyLTA2ICwgNWRcbiAgICAgICAgODAgOiBhMiwgMjAyMS0xMi0xMSwgMWRcbiAgICAgICAgODkgOiBhMywgMjAyMS0xMi0wNywgM2RcbiAgICAgICAgOTIgOiBhNCwgMjAyMS0xMS0zMSwgMWRcbiAgICAgICAgMTEzIDogYTUsIDIwMjEtMTItMDcsIDExZFxuICAgICAgICAxMTggOiBhNiwgMjAyMS0xMi0wOCwgNWRcbiAgICAgICAgMTIwIDogYTcsIDIwMjEtMTItMDgsIDNkXG4gICAgICAgIDEyMSA6IGE4LCAyMDIxLTEyLTEwLCAzZFxuICAgICAgICAxMjIgOiBhOSwgMjAyMS0xMi0xMywgMWRcbiAgICAgICAgMTI1IDogYTEwLCAyMDIxLTEyLTE4LCAxZCIsIm1lcm1haWQiOnsidGhlbWUiOiJkYXJrIn0sInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiAyMDIxLTEyLTA2ICwgNWRcbiAgICAgICAgODAgOiBhMiwgMjAyMS0xMi0xMSwgMWRcbiAgICAgICAgODkgOiBhMywgMjAyMS0xMi0wNywgM2RcbiAgICAgICAgOTIgOiBhNCwgMjAyMS0xMS0zMSwgMWRcbiAgICAgICAgMTEzIDogYTUsIDIwMjEtMTItMDcsIDExZFxuICAgICAgICAxMTggOiBhNiwgMjAyMS0xMi0wOCwgNWRcbiAgICAgICAgMTIwIDogYTcsIDIwMjEtMTItMDgsIDNkXG4gICAgICAgIDEyMSA6IGE4LCAyMDIxLTEyLTEwLCAzZFxuICAgICAgICAxMjIgOiBhOSwgMjAyMS0xMi0xMywgMWRcbiAgICAgICAgMTI1IDogYTEwLCAyMDIxLTEyLTE4LCAxZCIsIm1lcm1haWQiOiJ7XG4gIFwidGhlbWVcIjogXCJkYXJrXCJcbn0iLCJ1cGRhdGVFZGl0b3IiOmZhbHNlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6ZmFsc2V9)
 
 ### 💬 Discussions:
-- Azure cloud's credit is finished. Where should we migrate our web app?
+- How to prioritize recommending an article to a user?
+- How to prioritize recommending a user to a user?
 
 
 ### 𝌢 Decisions:
-- We decided to migrate to the Google Cloud. The transition was pretty smooth for us. 
-
+- Anil has asked about team input in the issues [#124](https://github.com/CAKES-coding/swe574-group2/issues/124) and [#126](https://github.com/CAKES-coding/swe574-group2/issues/126). We posted our comments, and we will come to a consensus.
 
 ### 🔭 Observations:
-- Comparing to the last milestone, we solved 5 more issues.
+- Comparing to the last milestone, we have 3 more issues.
+- This milestone is for the required two weeks effort, instead of the usual one week.
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- The issue board is not active as much as we want. Done issues are not progressed,
+- 
 
 #### 😊 Glad
-- Article Manager was solid. It didn't caus
+- We cleaned outstanding not-so-critical issues on the board.
+- 
 
 #### 😔 Sad
-- Except Emre, we didn't enter our efforts on time. We have to enter them as soon as we are done with an issue.
+- We have some code that is deprecated with the Django 4.0 update. It doesn't affect us now. But we have to revise in the future.

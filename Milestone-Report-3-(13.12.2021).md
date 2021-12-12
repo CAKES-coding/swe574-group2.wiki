@@ -32,6 +32,7 @@ We can see the end of the project.
 ### 📈 Workflow
 [![](https://mermaid.ink/img/eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiAyMDIxLTEyLTA2ICwgNWRcbiAgICAgICAgODAgOiBhMiwgMjAyMS0xMi0xMSwgMWRcbiAgICAgICAgODkgOiBhMywgMjAyMS0xMi0wNywgM2RcbiAgICAgICAgOTIgOiBhNCwgMjAyMS0xMS0zMSwgMWRcbiAgICAgICAgMTEzIDogYTUsIDIwMjEtMTItMDcsIDExZFxuICAgICAgICAxMTggOiBhNiwgMjAyMS0xMi0wOCwgNWRcbiAgICAgICAgMTIwIDogYTcsIDIwMjEtMTItMDgsIDNkXG4gICAgICAgIDEyMSA6IGE4LCAyMDIxLTEyLTEwLCAzZFxuICAgICAgICAxMjIgOiBhOSwgMjAyMS0xMi0xMywgMWRcbiAgICAgICAgMTI1IDogYTEwLCAyMDIxLTEyLTE4LCAxZCIsIm1lcm1haWQiOnsidGhlbWUiOiJkYXJrIn0sInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiAyMDIxLTEyLTA2ICwgNWRcbiAgICAgICAgODAgOiBhMiwgMjAyMS0xMi0xMSwgMWRcbiAgICAgICAgODkgOiBhMywgMjAyMS0xMi0wNywgM2RcbiAgICAgICAgOTIgOiBhNCwgMjAyMS0xMS0zMSwgMWRcbiAgICAgICAgMTEzIDogYTUsIDIwMjEtMTItMDcsIDExZFxuICAgICAgICAxMTggOiBhNiwgMjAyMS0xMi0wOCwgNWRcbiAgICAgICAgMTIwIDogYTcsIDIwMjEtMTItMDgsIDNkXG4gICAgICAgIDEyMSA6IGE4LCAyMDIxLTEyLTEwLCAzZFxuICAgICAgICAxMjIgOiBhOSwgMjAyMS0xMi0xMywgMWRcbiAgICAgICAgMTI1IDogYTEwLCAyMDIxLTEyLTE4LCAxZCIsIm1lcm1haWQiOiJ7XG4gIFwidGhlbWVcIjogXCJkYXJrXCJcbn0iLCJ1cGRhdGVFZGl0b3IiOmZhbHNlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6ZmFsc2V9)
 
+
 ### 💬 Discussions:
 - How to prioritize recommending an article to a user?
 - How to prioritize recommending a user to a user?
@@ -40,19 +41,21 @@ We can see the end of the project.
 ### 𝌢 Decisions:
 - Anil has asked about team input in the issues [#124](https://github.com/CAKES-coding/swe574-group2/issues/124) and [#126](https://github.com/CAKES-coding/swe574-group2/issues/126). We posted our comments, and we will come to a consensus.
 
+
 ### 🔭 Observations:
 - Comparing to the last milestone, we have 3 more issues.
 - This milestone is for the required two weeks effort, instead of the usual one week.
+- We have some code that is deprecated with the Django 4.0 update. It doesn't affect us now. But we have to revise in the future.
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- 
+- At the last meeting, talking about ideas, some of us had a hard time having their voice heard. The project manager should moderate the meetings and give word to each member in order.
 
 #### 😊 Glad
 - We cleaned outstanding not-so-critical issues on the board.
-- 
+- Team is helpful to each other. Available members volunteer for pair programming sessions.
 
 #### 😔 Sad
-- We have some code that is deprecated with the Django 4.0 update. It doesn't affect us now. But we have to revise in the future.
+- The issue [#118(https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.

@@ -58,4 +58,4 @@ We can see the end of the project.
 - Team is helpful to each other. Available members volunteer for pair programming sessions.
 
 #### 😔 Sad
-- The issue [#118(https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.
+- The issue [#118](https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.

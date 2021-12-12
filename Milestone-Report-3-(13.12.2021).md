@@ -17,7 +17,7 @@
 ### Issues:
 1. [x] [#77 User detail page](https://github.com/CAKES-coding/swe574-group2/issues/77)
 2. [x] [#80 Add profile page[PR]](https://github.com/CAKES-coding/swe574-group2/pull/80)
-3. [x] [#89 Add user follow and unfollow feature](https://github.com/CAKES-coding/swe574-group2/issues/89)
+3. [x] [#89 Add user follow and unfollow feature with mock data](https://github.com/CAKES-coding/swe574-group2/issues/89)
 4. [x] [#92 Change cloud platform](https://github.com/CAKES-coding/swe574-group2/issues/92)
 6. [ ] [#113 Following/Unfollowing User](https://github.com/CAKES-coding/swe574-group2/issues/113)
 6. [ ] [#118 Recent activities on profile page](https://github.com/CAKES-coding/swe574-group2/issues/118)

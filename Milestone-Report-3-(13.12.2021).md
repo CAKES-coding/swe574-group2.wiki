@@ -1,4 +1,4 @@
-# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (100% 🏆)
+# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (30% 🏆)
 
 ### Morale: 
 .
@@ -11,17 +11,20 @@
 
 👈 Preceding milestone: [Tag a fragment of an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
 
-👉 Succeeding milestone: [Suggest an Article & User (50%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
+👉 Succeeding milestone: [Suggest an Article & User (40%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
 
 ### Issues:
-1. ✅ [#67 Tag the whole article](https://github.com/CAKES-coding/swe574-group2/issues/67)
-2. ✅ [#68 Tag a fragment of an article](https://github.com/CAKES-coding/swe574-group2/issues/68)
-3. ✅ [#74 Research w3 annotation model for tagging (annotation)](https://github.com/CAKES-coding/swe574-group2/issues/74)
-4. ✅ [#73 Add examples to activity stream wiki page](https://github.com/CAKES-coding/swe574-group2/issues/73)
-5. ✅ [#88 Fix wiki item fetch dropdown](https://github.com/CAKES-coding/swe574-group2/issues/88)
-6. ✅ [#106 Feature/tag fragment of article[PR]](https://github.com/CAKES-coding/swe574-group2/pull/106)
-7. ✅ [#109 VM db configurations](https://github.com/CAKES-coding/swe574-group2/issues/109)
+1. [x] [#77 User detail page](https://github.com/CAKES-coding/swe574-group2/issues/77)
+2. [x] [#80 Add profile page[PR]](https://github.com/CAKES-coding/swe574-group2/pull/80)
+3. [x] [#89 Add user follow and unfollow feature](https://github.com/CAKES-coding/swe574-group2/issues/89)
+4. [x] [#92 Change cloud platform](https://github.com/CAKES-coding/swe574-group2/issues/92)
+6. [ ] [#113 Following/Unfollowing User](https://github.com/CAKES-coding/swe574-group2/issues/113)
+6. [ ] [#118 Recent activities on profile page](https://github.com/CAKES-coding/swe574-group2/issues/118)
+7. [ ] [#120 Histogram refinement](https://github.com/CAKES-coding/swe574-group2/issues/120)
+8. [ ] [#121 Another user's profile](https://github.com/CAKES-coding/swe574-group2/issues/121)
+9. [ ] [#122 Another user's profile[PR]](https://github.com/CAKES-coding/swe574-group2/pull/122)
+10. [ ] [#125 Feature/follow[PR]](https://github.com/CAKES-coding/swe574-group2/pull/125)
 
 
 ### 📈 Workflow

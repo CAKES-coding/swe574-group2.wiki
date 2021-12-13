@@ -37,6 +37,8 @@ We can see the end of the project.
 ### 💬 Discussions:
 - How to prioritize recommending an article to a user?
 - How to prioritize recommending a user to a user?
+- How is Follow/Unfollow going to be structured?
+- How is Upvote/Downvote going to be structured?
 
 
 ### 𝌢 Decisions:
@@ -45,7 +47,7 @@ We can see the end of the project.
 
 ### 🔭 Observations:
 - Comparing to the last milestone, we have 3 more issues.
-- This milestone is for the required two weeks effort, instead of the usual one week.
+- This milestone has required two weeks effort, instead of the usual one week.
 - We have some code that is deprecated with the Django 4.0 update. It doesn't affect us now. But we have to revise in the future.
 
 

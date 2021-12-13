@@ -53,6 +53,8 @@ We can see the end of the project.
 
 #### 😡 Mad
 - At the last meeting, talking about ideas, some of us had a hard time having their voice heard. The project manager should moderate the meetings and give word to each member in order.
+- We started developing Follow/Unfollow feature before having profile pages for other users. An issue for profile pages is opened.
+- The issue Follow/Unfollow feature's scope was too large to implement at once. It could actually be three separate issues. We have separated them.
 
 #### 😊 Glad
 - We cleaned outstanding not-so-critical issues on the board.

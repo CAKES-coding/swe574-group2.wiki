@@ -40,7 +40,7 @@ We can see the end of the project.
 
 
 ### 𝌢 Decisions:
-- Anil has asked about team input in the issues [#124](https://github.com/CAKES-coding/swe574-group2/issues/124) and [#126](https://github.com/CAKES-coding/swe574-group2/issues/126). We posted our comments, and we will come to a consensus.
+- Anil has asked about team input in the issues [#124](https://github.com/CAKES-coding/swe574-group2/issues/124) and [#126](https://github.com/CAKES-coding/swe574-group2/issues/126). The team gave their inputs. Anil will start implement some ratings with the inputs.
 
 
 ### 🔭 Observations:

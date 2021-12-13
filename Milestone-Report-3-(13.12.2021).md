@@ -1,4 +1,4 @@
-# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (30% 🏆)
+# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (36%)
 
 ### Morale: 💪 
 The team has energy. We are glad to learn a lot of things throughout the project. We also carry the optimism that comes with it.
@@ -16,7 +16,7 @@ We can see the end of the project.
 👉 Succeeding milestone: [Suggest an Article & User (40%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
 
-### Issues:
+### Issues (4/11): 
 1. [x] [#77 User detail page](https://github.com/CAKES-coding/swe574-group2/issues/77)
 2. [x] [#80 Add profile page[PR]](https://github.com/CAKES-coding/swe574-group2/pull/80)
 3. [x] [#89 Add user follow and unfollow feature with mock data](https://github.com/CAKES-coding/swe574-group2/issues/89)

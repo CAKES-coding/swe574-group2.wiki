@@ -58,6 +58,7 @@ We can see the end of the project.
 
 #### 😊 Glad
 - We cleaned outstanding not-so-critical issues on the board.
+- We added the individual efforts to effort table.
 - Team is helpful to each other. Available members volunteer for pair programming sessions.
 - The GitHub repo is coming to a beautiful shape day by day. It's gratifying to see progress.
 - Anil finally moved to his new apartment. Attended his first board meeting.

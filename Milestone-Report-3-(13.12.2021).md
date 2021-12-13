@@ -55,12 +55,15 @@ We can see the end of the project.
 
 #### 😡 Mad
 - At the last meeting, talking about ideas, some of us had a hard time having their voice heard. The project manager should moderate the meetings and give word to each member in order.
-- We started developing Follow/Unfollow feature before having profile pages for other users. An issue for profile pages is opened.
-- The issue Follow/Unfollow feature's scope was too large to implement at once. It could actually be three separate issues. We have separated them.
 
 #### 😊 Glad
 - We cleaned outstanding not-so-critical issues on the board.
 - Team is helpful to each other. Available members volunteer for pair programming sessions.
+- The GitHub repo is coming to a beautiful shape day by day. It's gratifying to see progress.
+- Anil finally moved to his new apartment. Attended his first board meeting.
+- No health issues.
 
 #### 😔 Sad
 - The issue [#118](https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.
+- We started developing Follow/Unfollow feature before having profile pages for other users. An issue for profile pages is opened.
+- The issue Follow/Unfollow feature's scope was too large to implement at once. It could actually be three separate issues. We have separated them.

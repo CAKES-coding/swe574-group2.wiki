@@ -68,6 +68,7 @@ According to [Activity Stream 2.0](https://www.w3.org/TR/activitystreams-core/) 
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://wikode.com/tag/123", // id of the tag
   "type": "Annotation",
+  "via": "https://www.wikidata.org/wiki/Q84263196",
   "body": [
     {
       "type": "TextualBody",

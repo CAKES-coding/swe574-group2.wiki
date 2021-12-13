@@ -62,7 +62,7 @@ We can see the end of the project.
 - Team is helpful to each other. Available members volunteer for pair programming sessions.
 - The GitHub repo is coming to a beautiful shape day by day. It's gratifying to see progress.
 - Anil finally moved to his new apartment. Attended his first board meeting.
-- No health issues.
+- No health issues except Semih has a tooth pulled.
 
 #### 😔 Sad
 - The issue [#118](https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.

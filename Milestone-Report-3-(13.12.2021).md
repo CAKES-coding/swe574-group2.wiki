@@ -27,7 +27,7 @@ We can see the end of the project.
 8. [ ] [#122 Another user's profile[PR]](https://github.com/CAKES-coding/swe574-group2/pull/122)
 9. [ ] [#125 Feature/follow[PR]](https://github.com/CAKES-coding/swe574-group2/pull/125)
 10. [ ] [#131 Can't reach own profile after follow](https://github.com/CAKES-coding/swe574-group2/issues/131)
-11. [ ] [Follow/Unfollower on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
+11. [ ] [#132 Follow/Unfollower on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
 
 
 ### 📈 Workflow

@@ -1,4 +1,4 @@
-# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (36%)
+# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (81%)
 
 ### Morale: 💪 
 The team has energy. We are glad to learn a lot of things throughout the project. We also carry the optimism that comes with it.

@@ -13,7 +13,7 @@ We can see the end of the project.
 
 👈 Preceding milestone: [Tag a fragment of an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
 
-👉 Succeeding milestone: [Suggest an Article & User (40%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
+👉 Succeeding milestone: [Suggest an Article & User (36%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
 
 ### Issues (9/11): 

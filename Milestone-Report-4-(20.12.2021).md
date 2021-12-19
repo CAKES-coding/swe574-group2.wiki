@@ -22,12 +22,12 @@ We can see the end of the project.
 3. [x] [#89 Add user follow and unfollow feature with mock data](https://github.com/CAKES-coding/swe574-group2/issues/89)
 4. [x] [#92 Change cloud platform](https://github.com/CAKES-coding/swe574-group2/issues/92)
 5. [x] [#113 Following/Unfollowing User](https://github.com/CAKES-coding/swe574-group2/issues/113)
-6. [ ] [#118 Recent activities on profile page](https://github.com/CAKES-coding/swe574-group2/issues/118)
+6. [x] [#118 Recent activities on profile page](https://github.com/CAKES-coding/swe574-group2/issues/118)
 7. [x] [#121 Another user's profile](https://github.com/CAKES-coding/swe574-group2/issues/121)
 8. [x] [#122 Another user's profile[PR]](https://github.com/CAKES-coding/swe574-group2/pull/122)
 9. [x] [#125 Feature/follow[PR]](https://github.com/CAKES-coding/swe574-group2/pull/125)
 10. [x] [#131 Can't reach own profile after follow](https://github.com/CAKES-coding/swe574-group2/issues/131)
-11. [ ] [#132 Follow/Unfollow on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
+11. [x] [#132 Follow/Unfollow on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
 
 
 ### 📈 Workflow

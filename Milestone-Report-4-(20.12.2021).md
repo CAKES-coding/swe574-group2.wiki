@@ -51,7 +51,6 @@ We all are very tired. This was the last milestone before the last feature miles
 
 #### 😡 Mad
 - Activity creation for feed had too much boiler plate code. It had to be refactored to be more dynamic.
-- 
 
 #### 😊 Glad
 - In [#146](https://github.com/CAKES-coding/swe574-group2/pull/146) Semih made a refactor that reduced 424 lines of code to 288 lines.

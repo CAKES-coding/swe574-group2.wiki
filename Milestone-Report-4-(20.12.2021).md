@@ -1,22 +1,21 @@
-# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (81%)
+# [Follow a user](https://github.com/CAKES-coding/swe574-group2/milestone/9) (100% 🏆)
 
-### Morale: 💪 
-The team has energy. We are glad to learn a lot of things throughout the project. We also carry the optimism that comes with it.
-We can see the end of the project. 
+### Morale: 😵 
+We all are very tired. This was the last milestone before the last feature milestone. We had to work extra to make it in time. 
 
 
 
 | Due by               | December 20, 2021 |
 |:---------------------|------------------:|
-| Last issue merged on | - |
+| Last issue merged on | December 19, 2021 |
 
 
 👈 Preceding milestone: [Tag a fragment of an article (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/5)
 
-👉 Succeeding milestone: [Suggest an Article & User (36%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
+👉 Succeeding milestone: [Suggest an Article & User (62%)](https://github.com/CAKES-coding/swe574-group2/milestone/10)
 
 
-### Issues (9/11): 
+### Issues (14/14): 
 1. [x] [#77 User detail page](https://github.com/CAKES-coding/swe574-group2/issues/77)
 2. [x] [#80 Add profile page[PR]](https://github.com/CAKES-coding/swe574-group2/pull/80)
 3. [x] [#89 Add user follow and unfollow feature with mock data](https://github.com/CAKES-coding/swe574-group2/issues/89)
@@ -28,6 +27,9 @@ We can see the end of the project.
 9. [x] [#125 Feature/follow[PR]](https://github.com/CAKES-coding/swe574-group2/pull/125)
 10. [x] [#131 Can't reach own profile after follow](https://github.com/CAKES-coding/swe574-group2/issues/131)
 11. [x] [#132 Follow/Unfollow on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
+12. [x] [#131 Feature/recent activities[PR]](https://github.com/CAKES-coding/swe574-group2/pull/141)
+13. [x] [#143 Develop to main[PR]](https://github.com/CAKES-coding/swe574-group2/pull/143)
+14. [x] [#144 Target on activities are always redirecting to article page.](https://github.com/CAKES-coding/swe574-group2/issues/144)
 
 
 ### 📈 Workflow
@@ -35,29 +37,24 @@ We can see the end of the project.
 
 
 ### 💬 Discussions:
-- How to prioritize recommending an article to a user?
-- How to prioritize recommending a user to a user?
-- How is Follow/Unfollow going to be structured?
-- How is Upvote/Downvote going to be structured?
-
+- Whould ve send a ready url to html, or send the id then parse it in the html?
 
 ### 𝌢 Decisions:
-- Anil has asked about team input in the issues 
+- It's better to parse in the Django side, then send a ready link to html. 
 
 
 ### 🔭 Observations:
-- Comparing to the last milestone, we have 3 more issues.
+- The PR meetings took 4 hours in two different sessions.
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- At the last meeting, talking about ideas, some of us had a hard time having their voice heard. The project manager should moderate the meetings and give word to each member in order.
+- Activity creation for feed had too much boiler plate code. It had to be refactored to be more dynamic.
+- 
 
 #### 😊 Glad
-- We cleaned outstanding not-so-critical issues on the board.
-
+- In [#146](https://github.com/CAKES-coding/swe574-group2/pull/146) Semih made a refactor that reduced 424 lines of code to 288 lines.
 
 #### 😔 Sad
-- The issue [#118](https://github.com/CAKES-coding/swe574-group2/issues/118) could not be understood by the assignee, and couldn't move forward. We need to be more descriptive with our issues.
-
+- Follow/Unfollow system was developed hard to extend. It's developed with click, and refresh page mentality. Instead, the focus should be on the Follow Button as a form component. And It could be replaced anywhere in the future.

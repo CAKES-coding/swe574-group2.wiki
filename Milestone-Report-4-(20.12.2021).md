@@ -37,14 +37,16 @@ We all are very tired. This was the last milestone before the last feature miles
 
 
 ### 💬 Discussions:
-- Whould ve send a ready url to html, or send the id then parse it in the html?
+- On the homepage, we have now feeds from various activities. These activities will contain url's of users and articles. We have discussed how to approach to this problem.
+
 
 ### 𝌢 Decisions:
-- It's better to parse in the Django side, then send a ready link to html. 
+- It's better to parse the URLs in the backend side, then send a ready to go link to HTML. We decided to create feedDTO (Data Transfer Object) class as an utility class. We separated the url creation from frontend and isolated it in backend.
 
 
 ### 🔭 Observations:
-- The PR meetings took 4 hours in two different sessions.
+- The team meetings took 4 hours in two different sessions.
+- Except Suggestion Milestone, the project requirements are completed.
 
 
 ### 📝 Lessons learned: 
@@ -54,6 +56,9 @@ We all are very tired. This was the last milestone before the last feature miles
 
 #### 😊 Glad
 - In [#146](https://github.com/CAKES-coding/swe574-group2/pull/146) Semih made a refactor that reduced 424 lines of code to 288 lines.
+- In team meeting, every team member was able to express their ideas and contribute to the team meetings in a better way. We believe that, last week's mad action became a glad one.
 
 #### 😔 Sad
-- Follow/Unfollow system was developed hard to extend. It's developed with click, and refresh page mentality. Instead, the focus should be on the Follow Button as a form component. And It could be replaced anywhere in the future.
+- We wanted to have our team meeting together in person, and try to have a discussion using affinity diagram. However, due to bad weather condition we postponed it.
+
+

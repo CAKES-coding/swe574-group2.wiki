@@ -27,7 +27,7 @@ We all are very tired. This was the last milestone before the last feature miles
 9. [x] [#125 Feature/follow[PR]](https://github.com/CAKES-coding/swe574-group2/pull/125)
 10. [x] [#131 Can't reach own profile after follow](https://github.com/CAKES-coding/swe574-group2/issues/131)
 11. [x] [#132 Follow/Unfollow on the followers list](https://github.com/CAKES-coding/swe574-group2/issues/132)
-12. [x] [#131 Feature/recent activities[PR]](https://github.com/CAKES-coding/swe574-group2/pull/141)
+12. [x] [#141 Feature/recent activities[PR]](https://github.com/CAKES-coding/swe574-group2/pull/141)
 13. [x] [#143 Develop to main[PR]](https://github.com/CAKES-coding/swe574-group2/pull/143)
 14. [x] [#144 Target on activities are always redirecting to article page.](https://github.com/CAKES-coding/swe574-group2/issues/144)
 

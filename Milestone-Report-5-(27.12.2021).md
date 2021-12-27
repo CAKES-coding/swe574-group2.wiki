@@ -16,8 +16,17 @@ We all are very tired. This was the last milestone before the last feature miles
 
 
 ### Issues (11/19): 
-1. [x] [#77 User detail page](https://github.com/CAKES-coding/swe574-group2/issues/77)
-2. [x] [#80 Add profile page[PR]](https://github.com/CAKES-coding/swe574-group2/pull/80)
+1. [x] [#63 Define activity model to be used in user activities](https://github.com/CAKES-coding/swe574-group2/issues/63)
+2. [x] [#64 Create Activity Manager](https://github.com/CAKES-coding/swe574-group2/issues/64)
+3. [x] [#103 Feature/activity_manager[PR]](https://github.com/CAKES-coding/swe574-group2/pull/103)
+4. [x] [#75 Create front end for home page](https://github.com/CAKES-coding/swe574-group2/issues/75)
+5. [x] [#138 Article detail on recent activity integration](https://github.com/CAKES-coding/swe574-group2/issues/138)
+6. [x] [#137 User url on homepage feed integration](https://github.com/CAKES-coding/swe574-group2/issues/137)
+7. [x] [#137 Refactor registration application on activity manager](https://github.com/CAKES-coding/swe574-group2/issues/139)
+8. [x] [#114 Upvote/Downvote tag](https://github.com/CAKES-coding/swe574-group2/issues/114)
+9. [x] [#135 Fetch wiki items that has "part of" relation with the selected wiki item](https://github.com/CAKES-coding/swe574-group2/issues/135)
+10. [x] [#140 RegistrationApplication relation removal](https://github.com/CAKES-coding/swe574-group2/issues/140)
+11. [x] [#157 Change tag view in article ](https://github.com/CAKES-coding/swe574-group2/issues/157)
 
 
 ### 📈 Workflow

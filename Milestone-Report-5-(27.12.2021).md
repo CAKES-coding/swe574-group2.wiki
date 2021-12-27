@@ -1,7 +1,7 @@
 # [Suggest an Article & User](https://github.com/CAKES-coding/swe574-group2/milestone/10) (57%)
 
-### Morale: 😵 
-We all are very tired. This was the last milestone before the last feature milestone. We had to work extra to make it in time. 
+### Morale: 🤌
+The project is all coming together. The team is delighted that the project is about to be concluded soon. 
 
 
 
@@ -39,32 +39,31 @@ We all are very tired. This was the last milestone before the last feature miles
 
 
 ### 📈 Workflow
-[![](https://mermaid.ink/img/eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiBhMSwgMjAyMS0xMS0yMyAsIDVkXG4gICAgICAgIDgwIDogYTIsIDIwMjEtMTEtMjgsIDFkXG4gICAgICAgIDg5IDogYTMsIDIwMjEtMTEtMjksIDdkXG4gICAgICAgIDkyIDogYTQsIDIwMjEtMTItMDEsIDFkXG4gICAgICAgIDExMyA6IGE1LCAyMDIxLTEyLTA2LCAxMGRcbiAgICAgICAgMTE4IDogYTYsIDIwMjEtMTItMDgsIDExZFxuICAgICAgICAxMjEgOiBhOCwgMjAyMS0xMi0xMCwgNWRcbiAgICAgICAgMTIyIDogYTksIDIwMjEtMTItMTUsIDFkXG4gICAgICAgIDEyNSA6IGExMCwgMjAyMS0xMi0xNywgMWRcbiAgICAgICAgMTMxIDogYTEwLCAyMDIxLTEyLTE2LCAxZFxuICAgICAgICAxMzIgOiBhMTAsIDIwMjEtMTItMTQsIDVkXG4gICAgICAgIDE0MSA6IGExMCwgMjAyMS0xMi0xOCwgMWRcbiAgICAgICAgMTQzIDogYTEwLCAyMDIxLTEyLTE4LCAxZFxuICAgICAgICAxNDQgOiBhMTAsIDIwMjEtMTItMTksIDFkIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRhcmsifSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNzcgOiBhMSwgMjAyMS0xMS0yMyAsIDVkXG4gICAgICAgIDgwIDogYTIsIDIwMjEtMTEtMjgsIDFkXG4gICAgICAgIDg5IDogYTMsIDIwMjEtMTEtMjksIDdkXG4gICAgICAgIDkyIDogYTQsIDIwMjEtMTItMDEsIDFkXG4gICAgICAgIDExMyA6IGE1LCAyMDIxLTEyLTA2LCAxMGRcbiAgICAgICAgMTE4IDogYTYsIDIwMjEtMTItMDgsIDExZFxuICAgICAgICAxMjEgOiBhOCwgMjAyMS0xMi0xMCwgNWRcbiAgICAgICAgMTIyIDogYTksIDIwMjEtMTItMTUsIDFkXG4gICAgICAgIDEyNSA6IGExMCwgMjAyMS0xMi0xNywgMWRcbiAgICAgICAgMTMxIDogYTEwLCAyMDIxLTEyLTE2LCAxZFxuICAgICAgICAxMzIgOiBhMTAsIDIwMjEtMTItMTQsIDVkXG4gICAgICAgIDE0MSA6IGExMCwgMjAyMS0xMi0xOCwgMWRcbiAgICAgICAgMTQzIDogYTEwLCAyMDIxLTEyLTE4LCAxZFxuICAgICAgICAxNDQgOiBhMTAsIDIwMjEtMTItMTksIDFkIiwibWVybWFpZCI6IntcbiAgXCJ0aGVtZVwiOiBcImRhcmtcIlxufSIsInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)
+[![](https://mermaid.ink/img/eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNjMgOiBhMSwgMjAyMS0xMS0zMCAsIDJkXG4gICAgICAgIDY0IDogYTIsIDIwMjEtMTItMDUsIDJkXG4gICAgICAgIDEwMyA6IGEzLCAyMDIxLTExLTA4LCAyOGRcbiAgICAgICAgNzUgOiBhNCwgMjAyMS0xMi0xNSwgNWRcbiAgICAgICAgMTM4IDogYTUsIDIwMjEtMTItMTEsIDVkXG4gICAgICAgIDEzNyA6IGE2LCAyMDIxLTEyLTEwLCA0ZFxuICAgICAgICAxMTQgOiBhOCwgMjAyMS0xMi0xMiwgNWRcbiAgICAgICAgMTM1IDogYTksIDIwMjEtMTItMTMsIDVkXG4gICAgICAgIDE0MCA6IGExMCwgMjAyMS0xMi0xNiwgNGRcbiAgICAgICAgMTU3IDogYTEwLCAyMDIxLTEyLTI1LCAyZFxuICAgICAgICAxMTUgOiBhMTAsIDIwMjEtMTItMjcsIDdkXG4gICAgICAgIDExNiA6IGExMCwgMjAyMS0xMi0yOCwgNmRcbiAgICAgICAgMTE3IDogYTEwLCAyMDIxLTEyLTI4LCA2ZFxuICAgICAgICAxMjQgOiBhMTAsIDIwMjEtMTItMjEsIDEyZFxuICAgICAgICAxMjYgOiBhMTAsIDIwMjEtMTItMjEsIDEyZFxuICAgICAgICAxNDggOiBhMTAsIDIwMjEtMTItMjEsIDRkXG4gICAgICAgIDE1NSA6IGExMCwgMjAyMS0xMi0yNywgOGRcbiAgICAgICAgMTYxIDogYTEwLCAyMDIxLTEyLTI2LCA5ZCIsIm1lcm1haWQiOnsidGhlbWUiOiJkYXJrIn0sInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)](https://mermaid-js.github.io/mermaid-live-editor/edit/#eyJjb2RlIjoiZ2FudHRcbiAgICB0aXRsZSBNaWxlc3RvbmUgV29ya2Zsb3dcbiAgICBkYXRlRm9ybWF0IFlZWVktTU0tRERcbiAgICAgICAgNjMgOiBhMSwgMjAyMS0xMS0zMCAsIDJkXG4gICAgICAgIDY0IDogYTIsIDIwMjEtMTItMDUsIDJkXG4gICAgICAgIDEwMyA6IGEzLCAyMDIxLTExLTA4LCAyOGRcbiAgICAgICAgNzUgOiBhNCwgMjAyMS0xMi0xNSwgNWRcbiAgICAgICAgMTM4IDogYTUsIDIwMjEtMTItMTEsIDVkXG4gICAgICAgIDEzNyA6IGE2LCAyMDIxLTEyLTEwLCA0ZFxuICAgICAgICAxMTQgOiBhOCwgMjAyMS0xMi0xMiwgNWRcbiAgICAgICAgMTM1IDogYTksIDIwMjEtMTItMTMsIDVkXG4gICAgICAgIDE0MCA6IGExMCwgMjAyMS0xMi0xNiwgNGRcbiAgICAgICAgMTU3IDogYTEwLCAyMDIxLTEyLTI1LCAyZFxuICAgICAgICAxMTUgOiBhMTAsIDIwMjEtMTItMjcsIDdkXG4gICAgICAgIDExNiA6IGExMCwgMjAyMS0xMi0yOCwgNmRcbiAgICAgICAgMTE3IDogYTEwLCAyMDIxLTEyLTI4LCA2ZFxuICAgICAgICAxMjQgOiBhMTAsIDIwMjEtMTItMjEsIDEyZFxuICAgICAgICAxMjYgOiBhMTAsIDIwMjEtMTItMjEsIDEyZFxuICAgICAgICAxNDggOiBhMTAsIDIwMjEtMTItMjEsIDRkXG4gICAgICAgIDE1NSA6IGExMCwgMjAyMS0xMi0yNywgOGRcbiAgICAgICAgMTYxIDogYTEwLCAyMDIxLTEyLTI2LCA5ZCIsIm1lcm1haWQiOiJ7XG4gIFwidGhlbWVcIjogXCJkYXJrXCJcbn0iLCJ1cGRhdGVFZGl0b3IiOmZhbHNlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6ZmFsc2V9)
 
 
 ### 💬 Discussions:
-- On the homepage, we have now feeds from various activities. These activities will contain url's of users and articles. We have discussed how to approach to this problem.
+- Tags on article details should resemble an 'activity' model.
+- Q-code of the tag shall be added to the activity body.
+- There needs to be a free tagging option (without wikidata id).
 
 
 ### 𝌢 Decisions:
-- It's better to parse the URLs in the backend side, then send a ready to go link to HTML. We decided to create feedDTO (Data Transfer Object) class as an utility class. We separated the url creation from frontend and isolated it in backend.
+- Make modifications to Article, Tag models to help UI resemble an activity model.
+- We do not accept nice to have features until this point forward to deliver robust software.
 
 
 ### 🔭 Observations:
-- The team meetings took 4 hours in two different sessions.
-- Except Suggestion Milestone, the project requirements are completed.
+- The earliest issue that is opened for this milestone is from 56 days ago (8 November).
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- Activity creation for feed had too much boiler plate code. It had to be refactored to be more dynamic.
+- Activity model is misunderstood by all the team. A tag activities body should contain the Qcode, not the label.
 
 #### 😊 Glad
-- In [#146](https://github.com/CAKES-coding/swe574-group2/pull/146) Semih made a refactor that reduced 424 lines of code to 288 lines.
-- In team meeting, every team member was able to express their ideas and contribute to the team meetings in a better way. We believe that, last week's mad action became a glad one.
+- We closed all feedbacks within one week.
 
 #### 😔 Sad
-- We wanted to have our team meeting together in person, and try to have a discussion using affinity diagram. However, due to bad weather condition we postponed it.
-
-
+- Last week's lesson ended at 23:00.

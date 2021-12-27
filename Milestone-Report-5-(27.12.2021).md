@@ -22,7 +22,7 @@ We all are very tired. This was the last milestone before the last feature miles
 4. [x] [#75 Create front end for home page](https://github.com/CAKES-coding/swe574-group2/issues/75)
 5. [x] [#138 Article detail on recent activity integration](https://github.com/CAKES-coding/swe574-group2/issues/138)
 6. [x] [#137 User url on homepage feed integration](https://github.com/CAKES-coding/swe574-group2/issues/137)
-7. [x] [#137 Refactor registration application on activity manager](https://github.com/CAKES-coding/swe574-group2/issues/139)
+7. [x] [#139 Refactor registration application on activity manager](https://github.com/CAKES-coding/swe574-group2/issues/139)
 8. [x] [#114 Upvote/Downvote tag](https://github.com/CAKES-coding/swe574-group2/issues/114)
 9. [x] [#135 Fetch wiki items that has "part of" relation with the selected wiki item](https://github.com/CAKES-coding/swe574-group2/issues/135)
 10. [x] [#140 RegistrationApplication relation removal](https://github.com/CAKES-coding/swe574-group2/issues/140)

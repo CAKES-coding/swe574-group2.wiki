@@ -27,6 +27,15 @@ We all are very tired. This was the last milestone before the last feature miles
 9. [x] [#135 Fetch wiki items that has "part of" relation with the selected wiki item](https://github.com/CAKES-coding/swe574-group2/issues/135)
 10. [x] [#140 RegistrationApplication relation removal](https://github.com/CAKES-coding/swe574-group2/issues/140)
 11. [x] [#157 Change tag view in article ](https://github.com/CAKES-coding/swe574-group2/issues/157)
+12. [ ] [#115 Incorporate tags to article search ](https://github.com/CAKES-coding/swe574-group2/issues/115)
+13. [ ] [#116 Rank semantic search results ](https://github.com/CAKES-coding/swe574-group2/issues/116)
+14. [ ] [#117 Tagged articles on profile ](https://github.com/CAKES-coding/swe574-group2/issues/117)
+15. [ ] [#124 Recommend an article to the user ](https://github.com/CAKES-coding/swe574-group2/issues/124)
+16. [ ] [#126 Recommend a user to the user ](https://github.com/CAKES-coding/swe574-group2/issues/126)
+17. [ ] [#148 Add scroll to tags view ](https://github.com/CAKES-coding/swe574-group2/issues/148)
+18. [ ] [#155 Suggestion Interval ](https://github.com/CAKES-coding/swe574-group2/issues/155)
+19. [ ] [#161 Get the suggesstion on home page ](https://github.com/CAKES-coding/swe574-group2/issues/161)
+
 
 
 ### 📈 Workflow

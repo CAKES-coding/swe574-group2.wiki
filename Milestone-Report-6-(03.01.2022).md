@@ -23,7 +23,7 @@ We feel the lightness of finishing last milestone on time.
 5. [x] [#114 Upvote/Downvote tag](https://github.com/CAKES-coding/swe574-group2/issues/114)
 6. [x] [#117 Tagged articles on profile ](https://github.com/CAKES-coding/swe574-group2/issues/117)
 7. [x] [#124 Recommend an article to the user ](https://github.com/CAKES-coding/swe574-group2/issues/124)
-8. [x] [#126 Recommend a user to the user ](https://github.com/CAKES-coding/swe574-group2/issues/12
+8. [x] [#126 Recommend a user to the user ](https://github.com/CAKES-coding/swe574-group2/issues/126)
 9. [x] [#135 Fetch wiki items that has "part of" relation with the selected wiki item](https://github.com/CAKES-coding/swe574-group2/issues/135)
 10. [x] [#137 User url on homepage feed integration](https://github.com/CAKES-coding/swe574-group2/issues/137)
 11. [x] [#138 Article detail on recent activity integration](https://github.com/CAKES-coding/swe574-group2/issues/138)

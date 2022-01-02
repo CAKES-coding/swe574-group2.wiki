@@ -1,13 +1,13 @@
-# [Suggest an Article & User](https://github.com/CAKES-coding/swe574-group2/milestone/10) (57%)
+# [Suggest an Article & User](https://github.com/CAKES-coding/swe574-group2/milestone/10) (90%)
 
-### Morale: 🤌
-The project is all coming together. The team is delighted that the project is about to be concluded soon. 
+### Morale: 😎
+We feel the lightness of finishing last milestone on time. 
 
 
 
-| Due by               | January 03, 2021 |
+| Due by               | January 03, 2022 |
 |:---------------------|------------------:|
-| Last issue merged on | - |
+| Last issue merged on | January 02, 2022 |
 
 
 👈 Preceding milestone: [Follow a user (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/9)
@@ -15,7 +15,7 @@ The project is all coming together. The team is delighted that the project is ab
 👉 Succeeding milestone: [Final Delivery (25%)](https://github.com/CAKES-coding/swe574-group2/milestone/11)
 
 
-### Issues (11/19): 
+### Issues (20/20): 
 1. [x] [#63 Define activity model to be used in user activities](https://github.com/CAKES-coding/swe574-group2/issues/63)
 2. [x] [#64 Create Activity Manager](https://github.com/CAKES-coding/swe574-group2/issues/64)
 3. [x] [#103 Feature/activity_manager[PR]](https://github.com/CAKES-coding/swe574-group2/pull/103)
@@ -27,14 +27,15 @@ The project is all coming together. The team is delighted that the project is ab
 9. [x] [#135 Fetch wiki items that has "part of" relation with the selected wiki item](https://github.com/CAKES-coding/swe574-group2/issues/135)
 10. [x] [#140 RegistrationApplication relation removal](https://github.com/CAKES-coding/swe574-group2/issues/140)
 11. [x] [#157 Change tag view in article ](https://github.com/CAKES-coding/swe574-group2/issues/157)
-12. [ ] [#115 Incorporate tags to article search ](https://github.com/CAKES-coding/swe574-group2/issues/115)
-13. [ ] [#116 Rank semantic search results ](https://github.com/CAKES-coding/swe574-group2/issues/116)
-14. [ ] [#117 Tagged articles on profile ](https://github.com/CAKES-coding/swe574-group2/issues/117)
-15. [ ] [#124 Recommend an article to the user ](https://github.com/CAKES-coding/swe574-group2/issues/124)
-16. [ ] [#126 Recommend a user to the user ](https://github.com/CAKES-coding/swe574-group2/issues/126)
-17. [ ] [#148 Add scroll to tags view ](https://github.com/CAKES-coding/swe574-group2/issues/148)
-18. [ ] [#155 Suggestion Interval ](https://github.com/CAKES-coding/swe574-group2/issues/155)
-19. [ ] [#161 Get the suggesstion on home page ](https://github.com/CAKES-coding/swe574-group2/issues/161)
+12. [x] [#115 Incorporate tags to article search ](https://github.com/CAKES-coding/swe574-group2/issues/115)
+13. [x] [#116 Rank semantic search results ](https://github.com/CAKES-coding/swe574-group2/issues/116)
+14. [x] [#117 Tagged articles on profile ](https://github.com/CAKES-coding/swe574-group2/issues/117)
+15. [x] [#124 Recommend an article to the user ](https://github.com/CAKES-coding/swe574-group2/issues/124)
+16. [x] [#126 Recommend a user to the user ](https://github.com/CAKES-coding/swe574-group2/issues/126)
+17. [x] [#148 Add scroll to tags view ](https://github.com/CAKES-coding/swe574-group2/issues/148)
+18. [x] [#155 Suggestion Interval ](https://github.com/CAKES-coding/swe574-group2/issues/155)
+19. [x] [#161 Get the suggesstion on home page ](https://github.com/CAKES-coding/swe574-group2/issues/161)
+20. [x] [#175 Suggested articles are decreasing ](https://github.com/CAKES-coding/swe574-group2/issues/175)
 
 
 

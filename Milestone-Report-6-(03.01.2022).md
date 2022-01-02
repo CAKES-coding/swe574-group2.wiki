@@ -12,7 +12,7 @@ We feel the lightness of finishing last milestone on time.
 
 👈 Preceding milestone: [Follow a user (100%)](https://github.com/CAKES-coding/swe574-group2/milestone/9)
 
-👉 Succeeding milestone: [Final Delivery (25%)](https://github.com/CAKES-coding/swe574-group2/milestone/11)
+👉 Succeeding milestone: [Final Delivery (40%)](https://github.com/CAKES-coding/swe574-group2/milestone/11)
 
 
 ### Issues (20/20): 

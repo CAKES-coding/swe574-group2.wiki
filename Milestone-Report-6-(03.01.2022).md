@@ -1,4 +1,4 @@
-# [Suggest an Article & User](https://github.com/CAKES-coding/swe574-group2/milestone/10) (90%)
+# [Suggest an Article & User](https://github.com/CAKES-coding/swe574-group2/milestone/10) (100% 🏆)
 
 ### Morale: 😎
 We feel the lightness of finishing last milestone on time. 
@@ -44,14 +44,26 @@ We feel the lightness of finishing last milestone on time.
 
 
 ### 💬 Discussions:
-- Tags on article details should resemble an 'activity' model.
-- Q-code of the tag shall be added to the activity body.
-- There needs to be a free tagging option (without wikidata id).
+- Each team member provided their suggestions cases regarding the 'suggestion' module. Which on should we pick?
+- How to prioritize suggestion cases?
 
 
 ### 𝌢 Decisions:
-- Make modifications to Article, Tag models to help UI resemble an activity model.
-- We do not accept nice to have features until this point forward to deliver robust software.
+- Suggestion model decided:
+  - Articles: 
+    - An article with a tag I used for another article (1),
+    - Tagged articles from a User I follow (2),
+    - A viewed article from a User I follow (3),
+    - Most viewed articles (4),
+    - Recently tagged articles (5),
+
+
+  - User: 
+    - Followed by a User that I follow
+    - Users who follow me but I do not follow them
+    - The most followed users,
+    - A user who viewed the same article as I viewed,
+    - A user who tagged the article I have tagged/viewed.
 
 
 ### 🔭 Observations:

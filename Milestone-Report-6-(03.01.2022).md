@@ -80,3 +80,4 @@ We feel the lightness of finishing last milestone on time.
 
 #### 😔 Sad
 - The course is ending. 😢
+- Atay Hoca has tested positive for Covid.

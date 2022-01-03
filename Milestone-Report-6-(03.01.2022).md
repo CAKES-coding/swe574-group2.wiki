@@ -65,16 +65,18 @@ We feel the lightness of finishing last milestone on time.
 
 
 ### 🔭 Observations:
-- The earliest issue that is opened for this milestone is from 56 days ago (8 November).
+- We made a 'fix round' (bug fixing after the merge) this week.
 
 
 ### 📝 Lessons learned: 
 
 #### 😡 Mad
-- Activity model is misunderstood by all the team. A tag activities body should contain the Qcode, not the label.
+- This week's PR session was 4 hours long, without any break.
 
 #### 😊 Glad
-- We closed all feedbacks within one week.
+- Anil played guitar for us.
+- We saw Bora on camera.
+- All milestones are finished on time.
 
 #### 😔 Sad
-- Last week's lesson ended at 23:00.
+- The course is ending. 😢

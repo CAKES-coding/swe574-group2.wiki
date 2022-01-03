@@ -57,13 +57,11 @@ We feel the lightness of finishing last milestone on time.
     - Most viewed articles (4),
     - Recently tagged articles (5),
 
-
   - User: 
-    - Followed by a User that I follow
-    - Users who follow me but I do not follow them
-    - The most followed users,
-    - A user who viewed the same article as I viewed,
-    - A user who tagged the article I have tagged/viewed.
+    - A user who viewed the same article as I viewed (1),
+    - Users who follow me but I do not follow them (2),
+    - Followed by a User that I follow (3),
+    - The most followed users (4).
 
 
 ### 🔭 Observations:
